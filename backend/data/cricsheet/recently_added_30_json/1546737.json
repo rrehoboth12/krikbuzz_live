@@ -1,0 +1,2636 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-24",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Mumbai",
+    "dates": [
+      "2026-11-22"
+    ],
+    "event": {
+      "name": "Syed Mushtaq Ali Trophy",
+      "group": "Elite, Group A"
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "officials": {
+      "match_referees": [
+        "A Bali"
+      ],
+      "umpires": [
+        "Anish Sahasrabudhe",
+        "MV Saidharshan Kumar"
+      ]
+    },
+    "outcome": {
+      "winner": "Chandigarh",
+      "by": {
+        "wickets": 7
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "Hardik Chowdhry"
+    ],
+    "players": {
+      "Karnataka": [
+        "LUVNITH SISODIA",
+        "KK Nair",
+        "AN Gautam",
+        "R Smaran",
+        "MK Pandey",
+        "L Manvanth Kumar",
+        "P Dubey",
+        "LR Kumar",
+        "Abhilash Shetty",
+        "S Achar",
+        "Yash Raj Punja"
+      ],
+      "Chandigarh": [
+        "M Vohra",
+        "Arjun Azad",
+        "Shivam Bhambri",
+        "Sanyam Saini",
+        "Nikhil Thakur",
+        "Bhagmender Lather",
+        "CS Dhindsa",
+        "NV Kumar",
+        "R Dhanda",
+        "Jagjit Singh",
+        "Hardik Chowdhry"
+      ]
+    },
+    "registry": {
+      "people": {
+        "A Bali": "782b2195",
+        "AN Gautam": "8b1dd4e6",
+        "Abhilash Shetty": "6b3fb8f8",
+        "Anish Sahasrabudhe": "2892df67",
+        "Arjun Azad": "05f904a0",
+        "Bhagmender Lather": "44cb17b4",
+        "CS Dhindsa": "48b74711",
+        "Hardik Chowdhry": "59a9b9e3",
+        "Jagjit Singh": "d221c0cf",
+        "KK Nair": "944533a5",
+        "L Manvanth Kumar": "73aee6dd",
+        "LR Kumar": "c3b46fe3",
+        "LUVNITH SISODIA": "a689af4b",
+        "M Vohra": "c03e2850",
+        "MK Pandey": "93b4fc78",
+        "MV Saidharshan Kumar": "54b6007b",
+        "NV Kumar": "f9c73b71",
+        "Nikhil Thakur": "2eff4e42",
+        "P Dubey": "ed5a5510",
+        "R Dhanda": "5c6a08e1",
+        "R Smaran": "c1e53c3f",
+        "S Achar": "3bad68e0",
+        "Sanyam Saini": "b26f46c8",
+        "Shivam Bhambri": "e4bfcaad",
+        "Yash Raj Punja": "02dfebbe"
+      },
+      "venues": {
+        "Bandra Kurla Complex, Mumbai": "4fbc052d"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "club",
+    "teams": [
+      "Karnataka",
+      "Chandigarh"
+    ],
+    "toss": {
+      "decision": "bat",
+      "winner": "Karnataka"
+    },
+    "venue": "Bandra Kurla Complex, Mumbai"
+  },
+  "innings": [
+    {
+      "team": "Karnataka",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "Jagjit Singh",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "KK Nair",
+              "bowler": "Jagjit Singh",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "KK Nair",
+              "bowler": "Jagjit Singh",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "Jagjit Singh",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "Jagjit Singh",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "Jagjit Singh",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "R Dhanda",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "KK Nair",
+              "bowler": "R Dhanda",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "KK Nair",
+              "bowler": "R Dhanda",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "KK Nair",
+              "bowler": "R Dhanda",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "R Dhanda",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "KK Nair",
+              "bowler": "R Dhanda",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "KK Nair",
+              "bowler": "CS Dhindsa",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "KK Nair",
+              "bowler": "CS Dhindsa",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "KK Nair",
+              "bowler": "CS Dhindsa",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "CS Dhindsa",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "CS Dhindsa",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "CS Dhindsa",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "KK Nair",
+              "bowler": "R Dhanda",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "R Dhanda",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "R Dhanda",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "KK Nair",
+              "bowler": "R Dhanda",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "KK Nair",
+              "bowler": "R Dhanda",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "R Dhanda",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "R Dhanda",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "Jagjit Singh",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "Jagjit Singh",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "Jagjit Singh",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "KK Nair",
+              "bowler": "Jagjit Singh",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "KK Nair",
+              "bowler": "Jagjit Singh",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "KK Nair",
+              "bowler": "Jagjit Singh",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "KK Nair",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "KK Nair",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "KK Nair",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "LUVNITH SISODIA",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "LUVNITH SISODIA",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "LUVNITH SISODIA",
+                  "fielders": [
+                    {
+                      "name": "M Vohra"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "AN Gautam",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "AN Gautam",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "AN Gautam",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "KK Nair",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "AN Gautam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "KK Nair",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "AN Gautam",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "AN Gautam",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "AN Gautam",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "AN Gautam",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "KK Nair",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "AN Gautam",
+                  "fielders": [
+                    {
+                      "name": "Arjun Azad"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "KK Nair",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "KK Nair",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "KK Nair",
+                  "fielders": [
+                    {
+                      "name": "Arjun Azad"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "MK Pandey",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "MK Pandey",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "MK Pandey",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "MK Pandey",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "R Smaran",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "MK Pandey",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "MK Pandey",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "MK Pandey",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "R Smaran",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "MK Pandey",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "MK Pandey",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "R Smaran",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "R Smaran",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "R Smaran",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "MK Pandey",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "MK Pandey",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "MK Pandey",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "R Smaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "R Smaran",
+              "bowler": "Bhagmender Lather",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "R Smaran",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "R Smaran",
+                  "kind": "caught and bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "L Manvanth Kumar",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "L Manvanth Kumar",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "L Manvanth Kumar",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "MK Pandey",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "L Manvanth Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "L Manvanth Kumar",
+              "bowler": "CS Dhindsa",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "L Manvanth Kumar",
+              "bowler": "CS Dhindsa",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "L Manvanth Kumar",
+              "bowler": "CS Dhindsa",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "L Manvanth Kumar",
+              "bowler": "CS Dhindsa",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "L Manvanth Kumar",
+              "bowler": "CS Dhindsa",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "MK Pandey",
+              "bowler": "CS Dhindsa",
+              "non_striker": "L Manvanth Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "MK Pandey",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "L Manvanth Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "MK Pandey",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "L Manvanth Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "L Manvanth Kumar",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "L Manvanth Kumar",
+                  "fielders": [
+                    {
+                      "name": "Arjun Azad"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "P Dubey",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "P Dubey",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "P Dubey",
+              "bowler": "Bhagmender Lather",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "P Dubey",
+              "bowler": "CS Dhindsa",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "P Dubey",
+              "bowler": "CS Dhindsa",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "P Dubey",
+              "bowler": "CS Dhindsa",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "P Dubey",
+              "bowler": "CS Dhindsa",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "P Dubey",
+              "bowler": "CS Dhindsa",
+              "non_striker": "MK Pandey",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "MK Pandey",
+              "bowler": "CS Dhindsa",
+              "non_striker": "P Dubey",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "MK Pandey",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "P Dubey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "MK Pandey",
+                  "kind": "caught and bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "LR Kumar",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "P Dubey",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "P Dubey",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "LR Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "P Dubey",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "LR Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "LR Kumar",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "P Dubey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "LR Kumar",
+              "bowler": "Hardik Chowdhry",
+              "non_striker": "P Dubey",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "P Dubey",
+              "bowler": "CS Dhindsa",
+              "non_striker": "LR Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "LR Kumar",
+              "bowler": "CS Dhindsa",
+              "non_striker": "P Dubey",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "P Dubey",
+              "bowler": "CS Dhindsa",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "LR Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "P Dubey",
+              "bowler": "CS Dhindsa",
+              "non_striker": "LR Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "P Dubey",
+                  "fielders": [
+                    {
+                      "name": "Shivam Bhambri"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "Abhilash Shetty",
+              "bowler": "CS Dhindsa",
+              "non_striker": "LR Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "Abhilash Shetty",
+              "bowler": "CS Dhindsa",
+              "non_striker": "LR Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "Abhilash Shetty",
+              "bowler": "CS Dhindsa",
+              "non_striker": "LR Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Abhilash Shetty",
+                  "kind": "bowled"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "LR Kumar",
+              "bowler": "Shivam Bhambri",
+              "non_striker": "S Achar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "LR Kumar",
+              "bowler": "Shivam Bhambri",
+              "non_striker": "S Achar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "LR Kumar",
+              "bowler": "Shivam Bhambri",
+              "non_striker": "S Achar",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "LR Kumar",
+              "bowler": "Shivam Bhambri",
+              "non_striker": "S Achar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "LR Kumar",
+              "bowler": "Shivam Bhambri",
+              "non_striker": "S Achar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "S Achar",
+              "bowler": "Shivam Bhambri",
+              "non_striker": "LR Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "S Achar",
+              "bowler": "Jagjit Singh",
+              "non_striker": "LR Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "LR Kumar",
+              "bowler": "Jagjit Singh",
+              "non_striker": "S Achar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "LR Kumar",
+              "bowler": "Jagjit Singh",
+              "non_striker": "S Achar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "LR Kumar",
+                  "fielders": [
+                    {
+                      "name": "Shivam Bhambri"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "Yash Raj Punja",
+              "bowler": "Jagjit Singh",
+              "non_striker": "S Achar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "Yash Raj Punja",
+              "bowler": "Jagjit Singh",
+              "non_striker": "S Achar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Yash Raj Punja",
+                  "fielders": [
+                    {
+                      "name": "Hardik Chowdhry"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Chandigarh",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "M Vohra",
+              "bowler": "S Achar",
+              "non_striker": "Arjun Azad",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "Arjun Azad",
+              "bowler": "S Achar",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "Arjun Azad",
+              "bowler": "S Achar",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "Arjun Azad",
+              "bowler": "S Achar",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "Arjun Azad",
+              "bowler": "S Achar",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "Arjun Azad",
+              "bowler": "S Achar",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Arjun Azad",
+                  "fielders": [
+                    {
+                      "name": "AN Gautam"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "Shivam Bhambri",
+              "bowler": "S Achar",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "Shivam Bhambri",
+              "bowler": "Abhilash Shetty",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "Shivam Bhambri",
+              "bowler": "Abhilash Shetty",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "Shivam Bhambri",
+              "bowler": "Abhilash Shetty",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "Shivam Bhambri",
+              "bowler": "Abhilash Shetty",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Shivam Bhambri",
+              "bowler": "Abhilash Shetty",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "Shivam Bhambri",
+              "bowler": "Abhilash Shetty",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "Shivam Bhambri",
+              "bowler": "Abhilash Shetty",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "Shivam Bhambri",
+              "bowler": "S Achar",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "M Vohra",
+              "bowler": "S Achar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "M Vohra",
+              "bowler": "S Achar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "M Vohra",
+              "bowler": "S Achar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "M Vohra",
+              "bowler": "S Achar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "M Vohra",
+              "bowler": "S Achar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "extras": {
+                "legbyes": 2
+              },
+              "non_striker": "M Vohra",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "M Vohra",
+              "bowler": "S Achar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "M Vohra",
+                  "fielders": [
+                    {
+                      "name": "MK Pandey"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "Sanyam Saini",
+              "bowler": "S Achar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Shivam Bhambri",
+              "bowler": "S Achar",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Shivam Bhambri",
+              "bowler": "S Achar",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Shivam Bhambri",
+              "bowler": "S Achar",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Shivam Bhambri",
+              "bowler": "S Achar",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Sanyam Saini",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Sanyam Saini",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 3,
+                "extras": 0,
+                "total": 3
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Sanyam Saini",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Sanyam Saini",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Sanyam Saini",
+              "bowler": "S Achar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Sanyam Saini",
+              "bowler": "S Achar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Sanyam Saini",
+              "bowler": "S Achar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Sanyam Saini",
+              "bowler": "S Achar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Shivam Bhambri",
+              "bowler": "S Achar",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Shivam Bhambri",
+              "bowler": "S Achar",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Sanyam Saini",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Sanyam Saini",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Sanyam Saini",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Sanyam Saini",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Shivam Bhambri",
+              "bowler": "P Dubey",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Sanyam Saini",
+              "bowler": "P Dubey",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Shivam Bhambri",
+              "bowler": "P Dubey",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Shivam Bhambri",
+              "bowler": "P Dubey",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Sanyam Saini",
+              "bowler": "P Dubey",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Sanyam Saini",
+              "bowler": "P Dubey",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "Sanyam Saini",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Shivam Bhambri",
+              "bowler": "Yash Raj Punja",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Shivam Bhambri",
+              "bowler": "AN Gautam",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Sanyam Saini",
+              "bowler": "AN Gautam",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "Sanyam Saini",
+              "bowler": "AN Gautam",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Shivam Bhambri",
+              "bowler": "AN Gautam",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Shivam Bhambri",
+              "bowler": "AN Gautam",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Sanyam Saini",
+              "bowler": "AN Gautam",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Sanyam Saini",
+              "bowler": "L Manvanth Kumar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Sanyam Saini",
+              "bowler": "L Manvanth Kumar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Shivam Bhambri",
+              "bowler": "L Manvanth Kumar",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Shivam Bhambri",
+              "bowler": "L Manvanth Kumar",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Sanyam Saini",
+              "bowler": "L Manvanth Kumar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Sanyam Saini",
+              "bowler": "L Manvanth Kumar",
+              "non_striker": "Shivam Bhambri",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Shivam Bhambri",
+              "bowler": "L Manvanth Kumar",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Shivam Bhambri",
+                  "fielders": [
+                    {
+                      "name": "L Manvanth Kumar"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Sanyam Saini",
+              "bowler": "KK Nair",
+              "non_striker": "Nikhil Thakur",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Sanyam Saini",
+              "bowler": "KK Nair",
+              "non_striker": "Nikhil Thakur",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Sanyam Saini",
+              "bowler": "KK Nair",
+              "non_striker": "Nikhil Thakur",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "Nikhil Thakur",
+              "bowler": "KK Nair",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "Nikhil Thakur",
+              "bowler": "KK Nair",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Sanyam Saini",
+              "bowler": "KK Nair",
+              "non_striker": "Nikhil Thakur",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Sanyam Saini",
+              "bowler": "KK Nair",
+              "non_striker": "Nikhil Thakur",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Nikhil Thakur",
+              "bowler": "L Manvanth Kumar",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.1",
+              "batter": "Nikhil Thakur",
+              "bowler": "L Manvanth Kumar",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Nikhil Thakur",
+              "bowler": "L Manvanth Kumar",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "Nikhil Thakur",
+              "bowler": "L Manvanth Kumar",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Sanyam Saini",
+              "bowler": "L Manvanth Kumar",
+              "non_striker": "Nikhil Thakur",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Nikhil Thakur",
+              "bowler": "L Manvanth Kumar",
+              "non_striker": "Sanyam Saini",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 96
+      }
+    }
+  ]
+}

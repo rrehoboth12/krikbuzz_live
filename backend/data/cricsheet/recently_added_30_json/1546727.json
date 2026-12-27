@@ -1,0 +1,3141 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-23",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "New Chandigarh",
+    "dates": [
+      "2026-11-20"
+    ],
+    "event": {
+      "name": "Syed Mushtaq Ali Trophy",
+      "group": "Elite, Group C"
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "officials": {
+      "match_referees": [
+        "Sanjay Verma"
+      ],
+      "tv_umpires": [
+        "HAS Khalid"
+      ],
+      "umpires": [
+        "P Jayapal",
+        "Vinod Seshan"
+      ]
+    },
+    "outcome": {
+      "winner": "Himachal Pradesh",
+      "by": {
+        "wickets": 5
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "AN Guleria"
+    ],
+    "players": {
+      "Puducherry": [
+        "A Bhanu Anand",
+        "V Bhardwaj",
+        "P Akash",
+        "Parameeswaran Sivaraman",
+        "Ankit Sharma",
+        "Aman Hakim Khan",
+        "Shashank Singh",
+        "Sagar Trivedi",
+        "Adil Ayub Tunda",
+        "Gaurav Yadav",
+        "Badal Rawat"
+      ],
+      "Himachal Pradesh": [
+        "VP Sharma",
+        "Ayush Jamwal",
+        "EC Sen",
+        "Pukhraj Mann",
+        "Vaibhav Kalta",
+        "MR Surroch",
+        "N Wadhera",
+        "Aryaman Singh",
+        "AN Guleria",
+        "Jitender Rana",
+        "Rohit Kumar"
+      ]
+    },
+    "registry": {
+      "people": {
+        "A Bhanu Anand": "73b87e4e",
+        "AN Guleria": "3bf3be9c",
+        "Adil Ayub Tunda": "b17bd27b",
+        "Aman Hakim Khan": "378daa89",
+        "Ankit Sharma": "24d94623",
+        "Aryaman Singh": "29d8f4f5",
+        "Ayush Jamwal": "fcd1dd35",
+        "Badal Rawat": "5b437ef5",
+        "EC Sen": "8a0ae9da",
+        "Gaurav Yadav": "3e5dc16b",
+        "HAS Khalid": "291ded7c",
+        "Jitender Rana": "773340d5",
+        "MR Surroch": "4590ff8b",
+        "N Wadhera": "d1a60072",
+        "P Akash": "37185bd8",
+        "P Jayapal": "209e51e8",
+        "Parameeswaran Sivaraman": "fdb68cc0",
+        "Pukhraj Mann": "4a9a8c3d",
+        "Rohit Kumar": "999a84f9",
+        "Sagar Trivedi": "8da6dbf1",
+        "Sanjay Verma": "bc19a37f",
+        "Shashank Singh": "26989d80",
+        "V Bhardwaj": "40bc5492",
+        "VP Sharma": "8f2c445f",
+        "Vaibhav Kalta": "ac46cd16",
+        "Vinod Seshan": "a3357a27"
+      },
+      "venues": {
+        "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh": "98010cd2"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "club",
+    "teams": [
+      "Puducherry",
+      "Himachal Pradesh"
+    ],
+    "toss": {
+      "decision": "field",
+      "winner": "Himachal Pradesh"
+    },
+    "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh"
+  },
+  "innings": [
+    {
+      "team": "Puducherry",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "A Bhanu Anand",
+              "bowler": "Rohit Kumar",
+              "non_striker": "V Bhardwaj",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "A Bhanu Anand",
+              "bowler": "Rohit Kumar",
+              "non_striker": "V Bhardwaj",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "A Bhanu Anand",
+              "bowler": "Rohit Kumar",
+              "non_striker": "V Bhardwaj",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "V Bhardwaj",
+              "bowler": "Rohit Kumar",
+              "non_striker": "A Bhanu Anand",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "V Bhardwaj",
+              "bowler": "Rohit Kumar",
+              "non_striker": "A Bhanu Anand",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "V Bhardwaj",
+              "bowler": "Rohit Kumar",
+              "non_striker": "A Bhanu Anand",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "A Bhanu Anand",
+              "bowler": "AN Guleria",
+              "non_striker": "V Bhardwaj",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "A Bhanu Anand",
+                  "fielders": [
+                    {
+                      "name": "Vaibhav Kalta"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "P Akash",
+              "bowler": "AN Guleria",
+              "non_striker": "V Bhardwaj",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "V Bhardwaj",
+              "bowler": "AN Guleria",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "V Bhardwaj",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "AN Guleria",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "AN Guleria",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "AN Guleria",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "P Akash",
+              "bowler": "Rohit Kumar",
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Rohit Kumar",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Rohit Kumar",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Rohit Kumar",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Rohit Kumar",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Rohit Kumar",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "P Akash",
+              "bowler": "AN Guleria",
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "P Akash",
+              "bowler": "AN Guleria",
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "P Akash",
+              "bowler": "AN Guleria",
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "P Akash",
+              "bowler": "AN Guleria",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "AN Guleria",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "P Akash",
+              "bowler": "AN Guleria",
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Aryaman Singh",
+              "extras": {
+                "byes": 1
+              },
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "P Akash",
+              "bowler": "Aryaman Singh",
+              "extras": {
+                "byes": 1
+              },
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Aryaman Singh",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Aryaman Singh",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Aryaman Singh",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Aryaman Singh",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "P Akash",
+              "bowler": "Jitender Rana",
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Ankit Sharma",
+              "bowler": "Jitender Rana",
+              "non_striker": "Parameeswaran Sivaraman",
+              "replacements": {
+                "role": [
+                  {
+                    "in": "Ankit Sharma",
+                    "out": "P Akash",
+                    "reason": "injury",
+                    "role": "batter"
+                  }
+                ]
+              },
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Jitender Rana",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Jitender Rana",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Jitender Rana",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Ankit Sharma",
+              "bowler": "Jitender Rana",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Ankit Sharma",
+              "bowler": "Jitender Rana",
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Ankit Sharma",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Ankit Sharma",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Ankit Sharma",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Jitender Rana",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Ankit Sharma",
+              "bowler": "Jitender Rana",
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Jitender Rana",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Jitender Rana",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Jitender Rana",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Jitender Rana",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Ankit Sharma",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Parameeswaran Sivaraman",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Parameeswaran Sivaraman",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Parameeswaran Sivaraman",
+                  "fielders": [
+                    {
+                      "name": "MR Surroch"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Ankit Sharma",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Ankit Sharma",
+              "bowler": "Aryaman Singh",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Ankit Sharma",
+              "bowler": "Aryaman Singh",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Aryaman Singh",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Ankit Sharma",
+              "bowler": "Aryaman Singh",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "Ankit Sharma",
+              "bowler": "Aryaman Singh",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Aryaman Singh",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Ankit Sharma",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Ayush Jamwal",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Ayush Jamwal",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Ankit Sharma",
+              "bowler": "Jitender Rana",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Ankit Sharma",
+              "bowler": "Jitender Rana",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Ankit Sharma",
+              "bowler": "Jitender Rana",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Jitender Rana",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Ankit Sharma",
+              "bowler": "Jitender Rana",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Ankit Sharma",
+              "bowler": "Jitender Rana",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Ankit Sharma",
+              "bowler": "Rohit Kumar",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.1",
+              "batter": "Ankit Sharma",
+              "bowler": "Rohit Kumar",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Rohit Kumar",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Ankit Sharma",
+              "bowler": "Rohit Kumar",
+              "non_striker": "Aman Hakim Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "Aman Hakim Khan",
+              "bowler": "Rohit Kumar",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Aman Hakim Khan",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Shashank Singh",
+              "bowler": "Rohit Kumar",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Ankit Sharma",
+              "bowler": "Rohit Kumar",
+              "non_striker": "Shashank Singh",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Shashank Singh",
+              "bowler": "MR Surroch",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Ankit Sharma",
+              "bowler": "MR Surroch",
+              "non_striker": "Shashank Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "Shashank Singh",
+              "bowler": "MR Surroch",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Shashank Singh",
+              "bowler": "MR Surroch",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Shashank Singh",
+              "bowler": "MR Surroch",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Ankit Sharma",
+              "bowler": "MR Surroch",
+              "non_striker": "Shashank Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "Shashank Singh",
+              "bowler": "MR Surroch",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Shashank Singh",
+                  "fielders": [
+                    {
+                      "name": "N Wadhera"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Ankit Sharma",
+              "bowler": "Aryaman Singh",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "P Akash",
+              "bowler": "Aryaman Singh",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "P Akash",
+              "bowler": "Aryaman Singh",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "P Akash",
+              "bowler": "Aryaman Singh",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Ankit Sharma",
+              "bowler": "Aryaman Singh",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "P Akash",
+              "bowler": "Aryaman Singh",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "Ankit Sharma",
+              "bowler": "MR Surroch",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "Ankit Sharma",
+              "bowler": "MR Surroch",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "P Akash",
+              "bowler": "MR Surroch",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "Ankit Sharma",
+              "bowler": "MR Surroch",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "Ankit Sharma",
+              "bowler": "MR Surroch",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "Ankit Sharma",
+              "bowler": "MR Surroch",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "Ankit Sharma",
+              "bowler": "Aryaman Singh",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "P Akash",
+              "bowler": "Aryaman Singh",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "Ankit Sharma",
+              "bowler": "Aryaman Singh",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Ankit Sharma",
+              "bowler": "Aryaman Singh",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "P Akash",
+              "bowler": "Aryaman Singh",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "Ankit Sharma",
+              "bowler": "Aryaman Singh",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "P Akash",
+              "bowler": "MR Surroch",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "Ankit Sharma",
+              "bowler": "MR Surroch",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "Ankit Sharma",
+              "bowler": "MR Surroch",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "Ankit Sharma",
+              "bowler": "MR Surroch",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "Ankit Sharma",
+              "bowler": "MR Surroch",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "P Akash",
+              "bowler": "MR Surroch",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "Ankit Sharma",
+              "bowler": "Rohit Kumar",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "P Akash",
+              "bowler": "Rohit Kumar",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "P Akash",
+              "bowler": "Rohit Kumar",
+              "non_striker": "Ankit Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "Ankit Sharma",
+              "bowler": "Rohit Kumar",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Ankit Sharma",
+                  "fielders": [
+                    {
+                      "name": "MR Surroch"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "Sagar Trivedi",
+              "bowler": "Rohit Kumar",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "P Akash",
+              "bowler": "Rohit Kumar",
+              "non_striker": "Sagar Trivedi",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "Sagar Trivedi",
+              "bowler": "AN Guleria",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "Sagar Trivedi",
+              "bowler": "AN Guleria",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "P Akash",
+              "bowler": "AN Guleria",
+              "extras": {
+                "wides": 2
+              },
+              "non_striker": "Sagar Trivedi",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "Sagar Trivedi",
+              "bowler": "AN Guleria",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "Sagar Trivedi",
+              "bowler": "AN Guleria",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Sagar Trivedi",
+                  "fielders": [
+                    {
+                      "name": "EC Sen"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "Adil Ayub Tunda",
+              "bowler": "AN Guleria",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Adil Ayub Tunda",
+                  "kind": "lbw"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "Gaurav Yadav",
+              "bowler": "AN Guleria",
+              "non_striker": "P Akash",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Gaurav Yadav",
+                  "kind": "bowled"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.7,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Himachal Pradesh",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "VP Sharma",
+              "bowler": "Gaurav Yadav",
+              "non_striker": "Ayush Jamwal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "VP Sharma",
+              "bowler": "Gaurav Yadav",
+              "non_striker": "Ayush Jamwal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "VP Sharma",
+              "bowler": "Gaurav Yadav",
+              "non_striker": "Ayush Jamwal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "VP Sharma",
+              "bowler": "Gaurav Yadav",
+              "non_striker": "Ayush Jamwal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "VP Sharma",
+              "bowler": "Gaurav Yadav",
+              "non_striker": "Ayush Jamwal",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "VP Sharma",
+              "bowler": "Gaurav Yadav",
+              "non_striker": "Ayush Jamwal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "Ayush Jamwal",
+              "bowler": "Adil Ayub Tunda",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Ayush Jamwal",
+                  "fielders": [
+                    {
+                      "name": "A Bhanu Anand"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "EC Sen",
+              "bowler": "Adil Ayub Tunda",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "VP Sharma",
+              "bowler": "Adil Ayub Tunda",
+              "non_striker": "EC Sen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "VP Sharma",
+              "bowler": "Adil Ayub Tunda",
+              "non_striker": "EC Sen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "VP Sharma",
+              "bowler": "Adil Ayub Tunda",
+              "non_striker": "EC Sen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "EC Sen",
+              "bowler": "Adil Ayub Tunda",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "EC Sen",
+                  "fielders": [
+                    {
+                      "name": "A Bhanu Anand"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "VP Sharma",
+              "bowler": "Gaurav Yadav",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "VP Sharma",
+              "bowler": "Gaurav Yadav",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "VP Sharma",
+              "bowler": "Gaurav Yadav",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Pukhraj Mann",
+              "bowler": "Gaurav Yadav",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "VP Sharma",
+              "bowler": "Gaurav Yadav",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "VP Sharma",
+              "bowler": "Gaurav Yadav",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Pukhraj Mann",
+              "bowler": "Adil Ayub Tunda",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "VP Sharma",
+              "bowler": "Adil Ayub Tunda",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "VP Sharma",
+              "bowler": "Adil Ayub Tunda",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "VP Sharma",
+              "bowler": "Adil Ayub Tunda",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "Pukhraj Mann",
+              "bowler": "Adil Ayub Tunda",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "VP Sharma",
+              "bowler": "Adil Ayub Tunda",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "VP Sharma",
+              "bowler": "Adil Ayub Tunda",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Pukhraj Mann",
+              "bowler": "Badal Rawat",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "VP Sharma",
+              "bowler": "Badal Rawat",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Pukhraj Mann",
+              "bowler": "Badal Rawat",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "VP Sharma",
+              "bowler": "Badal Rawat",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "VP Sharma",
+              "bowler": "Badal Rawat",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Pukhraj Mann",
+              "bowler": "Badal Rawat",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Pukhraj Mann",
+              "bowler": "Sagar Trivedi",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.1",
+              "batter": "Pukhraj Mann",
+              "bowler": "Sagar Trivedi",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Pukhraj Mann",
+              "bowler": "Sagar Trivedi",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Pukhraj Mann",
+              "bowler": "Sagar Trivedi",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Pukhraj Mann",
+              "bowler": "Sagar Trivedi",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Pukhraj Mann",
+              "bowler": "Sagar Trivedi",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Pukhraj Mann",
+              "bowler": "Sagar Trivedi",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "VP Sharma",
+              "bowler": "Sagar Trivedi",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Pukhraj Mann",
+              "bowler": "Badal Rawat",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "VP Sharma",
+              "bowler": "Badal Rawat",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Pukhraj Mann",
+              "bowler": "Badal Rawat",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "VP Sharma",
+              "bowler": "Badal Rawat",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "VP Sharma",
+              "bowler": "Badal Rawat",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Pukhraj Mann",
+              "bowler": "Badal Rawat",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Pukhraj Mann",
+              "bowler": "Aman Hakim Khan",
+              "non_striker": "VP Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "VP Sharma",
+              "bowler": "Aman Hakim Khan",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "VP Sharma",
+                  "fielders": [
+                    {
+                      "name": "V Bhardwaj"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Aman Hakim Khan",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Pukhraj Mann",
+              "bowler": "Aman Hakim Khan",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Aman Hakim Khan",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Pukhraj Mann",
+              "bowler": "Aman Hakim Khan",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Shashank Singh",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Shashank Singh",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Shashank Singh",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Pukhraj Mann",
+              "bowler": "Shashank Singh",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Shashank Singh",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Shashank Singh",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Shashank Singh",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Vaibhav Kalta",
+              "bowler": "P Akash",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Pukhraj Mann",
+              "bowler": "P Akash",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Pukhraj Mann",
+              "bowler": "P Akash",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Vaibhav Kalta",
+              "bowler": "P Akash",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "Vaibhav Kalta",
+              "bowler": "P Akash",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Pukhraj Mann",
+              "bowler": "P Akash",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Pukhraj Mann",
+              "bowler": "Shashank Singh",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Pukhraj Mann",
+              "bowler": "Shashank Singh",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "Pukhraj Mann",
+              "bowler": "Shashank Singh",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Shashank Singh",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Pukhraj Mann",
+              "bowler": "Shashank Singh",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Shashank Singh",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Pukhraj Mann",
+              "bowler": "Aman Hakim Khan",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Aman Hakim Khan",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Aman Hakim Khan",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Pukhraj Mann",
+              "bowler": "Aman Hakim Khan",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Pukhraj Mann",
+              "bowler": "Aman Hakim Khan",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Aman Hakim Khan",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Pukhraj Mann",
+              "bowler": "Aman Hakim Khan",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Pukhraj Mann",
+              "bowler": "Badal Rawat",
+              "non_striker": "Vaibhav Kalta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Badal Rawat",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Vaibhav Kalta",
+              "bowler": "Badal Rawat",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Vaibhav Kalta",
+                  "fielders": [
+                    {
+                      "name": "P Akash"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "MR Surroch",
+              "bowler": "Badal Rawat",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Pukhraj Mann",
+              "bowler": "Badal Rawat",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Pukhraj Mann",
+              "bowler": "Badal Rawat",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Pukhraj Mann",
+              "bowler": "Ankit Sharma",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Pukhraj Mann",
+              "bowler": "Ankit Sharma",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "MR Surroch",
+              "bowler": "Ankit Sharma",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "MR Surroch",
+              "bowler": "Ankit Sharma",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Pukhraj Mann",
+              "bowler": "Ankit Sharma",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Pukhraj Mann",
+              "bowler": "Ankit Sharma",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "Pukhraj Mann",
+              "bowler": "Ankit Sharma",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Pukhraj Mann",
+              "bowler": "Badal Rawat",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "Pukhraj Mann",
+              "bowler": "Badal Rawat",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "Pukhraj Mann",
+              "bowler": "Badal Rawat",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "MR Surroch",
+              "bowler": "Badal Rawat",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "MR Surroch",
+              "bowler": "Badal Rawat",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "MR Surroch",
+              "bowler": "Badal Rawat",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "Pukhraj Mann",
+              "bowler": "Ankit Sharma",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "MR Surroch",
+              "bowler": "Ankit Sharma",
+              "non_striker": "Pukhraj Mann",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "Pukhraj Mann",
+              "bowler": "Ankit Sharma",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Pukhraj Mann",
+                  "fielders": [
+                    {
+                      "name": "P Akash"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "N Wadhera",
+              "bowler": "Ankit Sharma",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "N Wadhera",
+              "bowler": "Ankit Sharma",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "MR Surroch",
+              "bowler": "Ankit Sharma",
+              "non_striker": "N Wadhera",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "N Wadhera",
+              "bowler": "P Akash",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "N Wadhera",
+              "bowler": "P Akash",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "MR Surroch",
+              "bowler": "P Akash",
+              "non_striker": "N Wadhera",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "N Wadhera",
+              "bowler": "P Akash",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "MR Surroch",
+              "bowler": "P Akash",
+              "non_striker": "N Wadhera",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "MR Surroch",
+              "bowler": "P Akash",
+              "non_striker": "N Wadhera",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "N Wadhera",
+              "bowler": "Ankit Sharma",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "N Wadhera",
+              "bowler": "Ankit Sharma",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "MR Surroch",
+              "bowler": "Ankit Sharma",
+              "non_striker": "N Wadhera",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "MR Surroch",
+              "bowler": "Ankit Sharma",
+              "non_striker": "N Wadhera",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "N Wadhera",
+              "bowler": "Ankit Sharma",
+              "non_striker": "MR Surroch",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.8,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 183
+      }
+    }
+  ]
+}

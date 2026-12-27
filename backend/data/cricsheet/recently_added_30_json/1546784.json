@@ -1,0 +1,3199 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-12-01",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Kolkata",
+    "dates": [
+      "2026-11-26"
+    ],
+    "event": {
+      "name": "Syed Mushtaq Ali Trophy",
+      "group": "Elite, Group D"
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "officials": {
+      "match_referees": [
+        "IR Siddiqui"
+      ],
+      "umpires": [
+        "Abhijit Bhattacharya",
+        "KM Gandhi"
+      ]
+    },
+    "outcome": {
+      "winner": "Vidarbha",
+      "by": {
+        "runs": 34
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "AR Mokhade"
+    ],
+    "players": {
+      "Vidarbha": [
+        "Atharva Taide",
+        "DV Malewar",
+        "AR Mokhade",
+        "YV Rathod",
+        "V Bisht",
+        "NN Bhute",
+        "YD Kadam",
+        "DG Nalkande",
+        "PR Rekhade",
+        "VRC Jajoo",
+        "PP Hinge"
+      ],
+      "Chhattisgarh": [
+        "SS Soni",
+        "Amandeep Khare",
+        "Vikalp Tiwari",
+        "Dev Aditya Singh",
+        "Ajay Mandal",
+        "Shashank Chandrakar",
+        "R Pradhan",
+        "Vijay Yadav",
+        "Dharmendrasinh Jadeja",
+        "J Yadav",
+        "Sourabh Majumdar"
+      ]
+    },
+    "registry": {
+      "people": {
+        "AR Mokhade": "e2f3201a",
+        "Abhijit Bhattacharya": "59ec9638",
+        "Ajay Mandal": "31ee319e",
+        "Amandeep Khare": "6c6cc94c",
+        "Atharva Taide": "1ac746c8",
+        "DG Nalkande": "cd8d2859",
+        "DV Malewar": "9e6032fa",
+        "Dev Aditya Singh": "325cf2cd",
+        "Dharmendrasinh Jadeja": "d330f9b9",
+        "IR Siddiqui": "6436f803",
+        "J Yadav": "81049310",
+        "KM Gandhi": "a9421c64",
+        "NN Bhute": "5f06c5a8",
+        "PP Hinge": "ece7b6b3",
+        "PR Rekhade": "17196bf7",
+        "R Pradhan": "929cc56c",
+        "SS Soni": "05ac372b",
+        "Shashank Chandrakar": "9c20688d",
+        "Sourabh Majumdar": "30225730",
+        "V Bisht": "c489ef5c",
+        "VRC Jajoo": "a6f6cdbc",
+        "Vijay Yadav": "c0348ab9",
+        "Vikalp Tiwari": "16e94e65",
+        "YD Kadam": "9caa1cad",
+        "YV Rathod": "5e941faa"
+      },
+      "venues": {
+        "Eden Gardens, Kolkata": "672f066b"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "club",
+    "teams": [
+      "Vidarbha",
+      "Chhattisgarh"
+    ],
+    "toss": {
+      "decision": "bat",
+      "winner": "Vidarbha"
+    },
+    "venue": "Eden Gardens, Kolkata"
+  },
+  "innings": [
+    {
+      "team": "Vidarbha",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "Atharva Taide",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "Atharva Taide",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "DV Malewar",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "DV Malewar",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "DV Malewar",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "DV Malewar",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "Atharva Taide",
+              "bowler": "Dev Aditya Singh",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "Atharva Taide",
+              "bowler": "Dev Aditya Singh",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "DV Malewar",
+              "bowler": "Dev Aditya Singh",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "DV Malewar",
+              "bowler": "Dev Aditya Singh",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "DV Malewar",
+              "bowler": "Dev Aditya Singh",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "DV Malewar",
+              "bowler": "Dev Aditya Singh",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "Atharva Taide",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "DV Malewar",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "DV Malewar",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "DV Malewar",
+              "bowler": "Sourabh Majumdar",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "DV Malewar",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "DV Malewar",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "DV Malewar",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "DV Malewar",
+              "bowler": "J Yadav",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Atharva Taide",
+              "bowler": "J Yadav",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Atharva Taide",
+              "bowler": "J Yadav",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "Atharva Taide",
+              "bowler": "J Yadav",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "Atharva Taide",
+              "bowler": "J Yadav",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "Atharva Taide",
+              "bowler": "J Yadav",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Atharva Taide",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "DV Malewar",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Atharva Taide",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "DV Malewar",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "DV Malewar",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "DV Malewar",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Atharva Taide",
+              "bowler": "J Yadav",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Atharva Taide",
+              "bowler": "J Yadav",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Atharva Taide",
+              "bowler": "J Yadav",
+              "non_striker": "DV Malewar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "DV Malewar",
+              "bowler": "J Yadav",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "DV Malewar",
+              "bowler": "J Yadav",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "DV Malewar",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "AR Mokhade",
+              "bowler": "J Yadav",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Atharva Taide",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Atharva Taide",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "AR Mokhade",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "AR Mokhade",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Atharva Taide",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "AR Mokhade",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "AR Mokhade",
+              "bowler": "Vijay Yadav",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Atharva Taide",
+              "bowler": "Vijay Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Atharva Taide",
+              "bowler": "Vijay Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Atharva Taide",
+              "bowler": "Vijay Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "AR Mokhade",
+              "bowler": "Vijay Yadav",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Atharva Taide",
+              "bowler": "Vijay Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Atharva Taide",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "AR Mokhade",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Atharva Taide",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Atharva Taide",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "AR Mokhade",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Atharva Taide",
+              "bowler": "Dharmendrasinh Jadeja",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Atharva Taide",
+              "bowler": "Vijay Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "AR Mokhade",
+              "bowler": "Vijay Yadav",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "AR Mokhade",
+              "bowler": "Vijay Yadav",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "AR Mokhade",
+              "bowler": "Vijay Yadav",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "AR Mokhade",
+              "bowler": "Vijay Yadav",
+              "non_striker": "Atharva Taide",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Atharva Taide",
+              "bowler": "Vijay Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Atharva Taide",
+                  "fielders": [
+                    {
+                      "name": "Amandeep Khare"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "AR Mokhade",
+              "bowler": "Ajay Mandal",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "AR Mokhade",
+              "bowler": "Ajay Mandal",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "YV Rathod",
+              "bowler": "Ajay Mandal",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "AR Mokhade",
+              "bowler": "Ajay Mandal",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "YV Rathod",
+              "bowler": "Ajay Mandal",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "AR Mokhade",
+              "bowler": "Ajay Mandal",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "AR Mokhade",
+              "bowler": "Vijay Yadav",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "AR Mokhade",
+              "bowler": "Vijay Yadav",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "YV Rathod",
+              "bowler": "Vijay Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "AR Mokhade",
+              "bowler": "Vijay Yadav",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "YV Rathod",
+              "bowler": "Vijay Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "AR Mokhade",
+              "bowler": "Vijay Yadav",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "AR Mokhade",
+              "bowler": "Ajay Mandal",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "YV Rathod",
+              "bowler": "Ajay Mandal",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "AR Mokhade",
+              "bowler": "Ajay Mandal",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "YV Rathod",
+              "bowler": "Ajay Mandal",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "AR Mokhade",
+              "bowler": "Ajay Mandal",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "AR Mokhade",
+              "bowler": "Ajay Mandal",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "YV Rathod",
+              "bowler": "J Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "AR Mokhade",
+              "bowler": "J Yadav",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "AR Mokhade",
+              "bowler": "J Yadav",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "YV Rathod",
+              "bowler": "J Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "AR Mokhade",
+              "bowler": "J Yadav",
+              "extras": {
+                "wides": 2
+              },
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "YV Rathod",
+              "bowler": "J Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "YV Rathod",
+              "bowler": "J Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "YV Rathod",
+              "bowler": "Ajay Mandal",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "AR Mokhade",
+              "bowler": "Ajay Mandal",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "YV Rathod",
+              "bowler": "Ajay Mandal",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "AR Mokhade",
+              "bowler": "Ajay Mandal",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "AR Mokhade",
+              "bowler": "Ajay Mandal",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "YV Rathod",
+              "bowler": "Ajay Mandal",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "YV Rathod",
+              "bowler": "J Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "YV Rathod",
+              "bowler": "J Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "AR Mokhade",
+              "bowler": "J Yadav",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "AR Mokhade",
+              "bowler": "J Yadav",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "AR Mokhade",
+              "bowler": "J Yadav",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "YV Rathod",
+              "bowler": "J Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "YV Rathod",
+              "bowler": "J Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "YV Rathod",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "YV Rathod",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "AR Mokhade",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "YV Rathod",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "AR Mokhade",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "AR Mokhade",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "AR Mokhade",
+              "bowler": "Vijay Yadav",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "YV Rathod",
+              "bowler": "Vijay Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "YV Rathod",
+              "bowler": "Vijay Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "YV Rathod",
+              "bowler": "Vijay Yadav",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "YV Rathod",
+              "bowler": "Vijay Yadav",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "YV Rathod",
+              "bowler": "Vijay Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "AR Mokhade",
+              "bowler": "Vijay Yadav",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "YV Rathod",
+              "bowler": "Vijay Yadav",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "AR Mokhade",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "YV Rathod",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "YV Rathod",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "YV Rathod",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "V Bisht",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "V Bisht",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "AR Mokhade",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "AR Mokhade",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "V Bisht",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "AR Mokhade",
+              "bowler": "Sourabh Majumdar",
+              "non_striker": "V Bisht",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "AR Mokhade",
+              "bowler": "Dev Aditya Singh",
+              "non_striker": "V Bisht",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "AR Mokhade",
+              "bowler": "Dev Aditya Singh",
+              "non_striker": "V Bisht",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "AR Mokhade",
+              "bowler": "Dev Aditya Singh",
+              "non_striker": "V Bisht",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "AR Mokhade",
+                  "fielders": [
+                    {
+                      "substitute": true
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "NN Bhute",
+              "bowler": "Dev Aditya Singh",
+              "non_striker": "V Bisht",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              },
+              "wickets": [
+                {
+                  "player_out": "V Bisht",
+                  "fielders": [
+                    {
+                      "name": "Vikalp Tiwari"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "NN Bhute",
+              "bowler": "Dev Aditya Singh",
+              "non_striker": "YD Kadam",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "YD Kadam",
+              "bowler": "Dev Aditya Singh",
+              "non_striker": "NN Bhute",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Chhattisgarh",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "SS Soni",
+              "bowler": "NN Bhute",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "SS Soni",
+              "bowler": "NN Bhute",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "Amandeep Khare",
+              "bowler": "NN Bhute",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "SS Soni",
+              "bowler": "NN Bhute",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "SS Soni",
+              "bowler": "NN Bhute",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "Amandeep Khare",
+              "bowler": "NN Bhute",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "SS Soni",
+              "bowler": "PP Hinge",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "SS Soni",
+              "bowler": "PP Hinge",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "Amandeep Khare",
+              "bowler": "PP Hinge",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "Amandeep Khare",
+              "bowler": "PP Hinge",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Amandeep Khare",
+              "bowler": "PP Hinge",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "SS Soni",
+              "bowler": "PP Hinge",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "Amandeep Khare",
+              "bowler": "NN Bhute",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.1",
+              "batter": "Amandeep Khare",
+              "bowler": "NN Bhute",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Amandeep Khare",
+              "bowler": "NN Bhute",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Amandeep Khare",
+              "bowler": "NN Bhute",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Amandeep Khare",
+              "bowler": "NN Bhute",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Amandeep Khare",
+              "bowler": "NN Bhute",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Amandeep Khare",
+              "bowler": "NN Bhute",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "SS Soni",
+              "bowler": "DG Nalkande",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "SS Soni",
+              "bowler": "DG Nalkande",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "SS Soni",
+              "bowler": "DG Nalkande",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "SS Soni",
+              "bowler": "DG Nalkande",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "SS Soni",
+              "bowler": "DG Nalkande",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "Amandeep Khare",
+              "bowler": "DG Nalkande",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Amandeep Khare",
+              "bowler": "PR Rekhade",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "Amandeep Khare",
+              "bowler": "PR Rekhade",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Amandeep Khare",
+              "bowler": "PR Rekhade",
+              "non_striker": "SS Soni",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "SS Soni",
+              "bowler": "PR Rekhade",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "SS Soni",
+                  "kind": "caught and bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Vikalp Tiwari",
+              "bowler": "PR Rekhade",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Vikalp Tiwari",
+              "bowler": "PR Rekhade",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Vikalp Tiwari",
+              "bowler": "YD Kadam",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Vikalp Tiwari",
+              "bowler": "YD Kadam",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Vikalp Tiwari",
+              "bowler": "PR Rekhade",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Amandeep Khare",
+              "bowler": "PR Rekhade",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Vikalp Tiwari",
+              "bowler": "PR Rekhade",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Amandeep Khare",
+              "bowler": "PR Rekhade",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Vikalp Tiwari",
+              "bowler": "PR Rekhade",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Amandeep Khare",
+              "bowler": "PR Rekhade",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Vikalp Tiwari",
+              "bowler": "YD Kadam",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Vikalp Tiwari",
+              "bowler": "YD Kadam",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Amandeep Khare",
+              "bowler": "PR Rekhade",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Amandeep Khare",
+              "bowler": "PR Rekhade",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Vikalp Tiwari",
+              "bowler": "PR Rekhade",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Amandeep Khare",
+              "bowler": "PR Rekhade",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Vikalp Tiwari",
+              "bowler": "PR Rekhade",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Vikalp Tiwari",
+              "bowler": "PR Rekhade",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "non_striker": "Vikalp Tiwari",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Vikalp Tiwari",
+              "bowler": "YD Kadam",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Vikalp Tiwari",
+              "bowler": "YD Kadam",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Vikalp Tiwari",
+                  "fielders": [
+                    {
+                      "name": "DV Malewar"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Dev Aditya Singh",
+              "bowler": "YD Kadam",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "non_striker": "Dev Aditya Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Dev Aditya Singh",
+              "bowler": "YD Kadam",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Dev Aditya Singh",
+              "bowler": "DG Nalkande",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Amandeep Khare",
+              "bowler": "DG Nalkande",
+              "non_striker": "Dev Aditya Singh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "Amandeep Khare",
+              "bowler": "DG Nalkande",
+              "non_striker": "Dev Aditya Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Dev Aditya Singh",
+              "bowler": "DG Nalkande",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Amandeep Khare",
+              "bowler": "DG Nalkande",
+              "non_striker": "Dev Aditya Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Dev Aditya Singh",
+              "bowler": "DG Nalkande",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Dev Aditya Singh",
+              "bowler": "YD Kadam",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Dev Aditya Singh",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Ajay Mandal",
+              "bowler": "YD Kadam",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Ajay Mandal",
+              "bowler": "YD Kadam",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Amandeep Khare",
+              "bowler": "YD Kadam",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Ajay Mandal",
+              "bowler": "YD Kadam",
+              "non_striker": "Amandeep Khare",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Amandeep Khare",
+              "bowler": "PP Hinge",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Amandeep Khare",
+                  "fielders": [
+                    {
+                      "name": "VRC Jajoo"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Shashank Chandrakar",
+              "bowler": "PP Hinge",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Ajay Mandal",
+              "bowler": "PP Hinge",
+              "non_striker": "Shashank Chandrakar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "Ajay Mandal",
+              "bowler": "PP Hinge",
+              "non_striker": "Shashank Chandrakar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Shashank Chandrakar",
+              "bowler": "PP Hinge",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Shashank Chandrakar",
+              "bowler": "PP Hinge",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Shashank Chandrakar",
+              "bowler": "V Bisht",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Ajay Mandal",
+              "bowler": "V Bisht",
+              "non_striker": "Shashank Chandrakar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "Shashank Chandrakar",
+              "bowler": "V Bisht",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Ajay Mandal",
+              "bowler": "V Bisht",
+              "non_striker": "Shashank Chandrakar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Shashank Chandrakar",
+              "bowler": "V Bisht",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "Ajay Mandal",
+              "bowler": "V Bisht",
+              "non_striker": "Shashank Chandrakar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Ajay Mandal",
+              "bowler": "PR Rekhade",
+              "non_striker": "Shashank Chandrakar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "Shashank Chandrakar",
+              "bowler": "PR Rekhade",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "Shashank Chandrakar",
+              "bowler": "PR Rekhade",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "Ajay Mandal",
+              "bowler": "PR Rekhade",
+              "non_striker": "Shashank Chandrakar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Shashank Chandrakar",
+              "bowler": "PR Rekhade",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "Shashank Chandrakar",
+              "bowler": "PR Rekhade",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "Shashank Chandrakar",
+              "bowler": "PR Rekhade",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "Shashank Chandrakar",
+              "bowler": "PP Hinge",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.1",
+              "batter": "Shashank Chandrakar",
+              "bowler": "PP Hinge",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "Ajay Mandal",
+              "bowler": "PP Hinge",
+              "non_striker": "Shashank Chandrakar",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "Ajay Mandal",
+              "bowler": "PP Hinge",
+              "non_striker": "Shashank Chandrakar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "Shashank Chandrakar",
+              "bowler": "PP Hinge",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "Shashank Chandrakar",
+              "bowler": "PP Hinge",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Shashank Chandrakar",
+                  "fielders": [
+                    {
+                      "name": "VRC Jajoo"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "R Pradhan",
+              "bowler": "PP Hinge",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "Ajay Mandal",
+              "bowler": "DG Nalkande",
+              "non_striker": "R Pradhan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "R Pradhan",
+              "bowler": "DG Nalkande",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "R Pradhan",
+              "bowler": "DG Nalkande",
+              "non_striker": "Ajay Mandal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Ajay Mandal",
+              "bowler": "DG Nalkande",
+              "non_striker": "R Pradhan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Ajay Mandal",
+                  "fielders": [
+                    {
+                      "name": "NN Bhute"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "Vijay Yadav",
+              "bowler": "DG Nalkande",
+              "non_striker": "R Pradhan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Vijay Yadav",
+                  "fielders": [
+                    {
+                      "name": "NN Bhute"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "Dharmendrasinh Jadeja",
+              "bowler": "DG Nalkande",
+              "non_striker": "R Pradhan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "R Pradhan",
+              "bowler": "NN Bhute",
+              "non_striker": "Dharmendrasinh Jadeja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "Dharmendrasinh Jadeja",
+              "bowler": "NN Bhute",
+              "non_striker": "R Pradhan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "R Pradhan",
+              "bowler": "NN Bhute",
+              "non_striker": "Dharmendrasinh Jadeja",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "R Pradhan",
+                  "fielders": [
+                    {
+                      "name": "Atharva Taide"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "J Yadav",
+              "bowler": "NN Bhute",
+              "non_striker": "Dharmendrasinh Jadeja",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "J Yadav",
+              "bowler": "NN Bhute",
+              "non_striker": "Dharmendrasinh Jadeja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "Dharmendrasinh Jadeja",
+              "bowler": "NN Bhute",
+              "non_striker": "J Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "Dharmendrasinh Jadeja",
+              "bowler": "PP Hinge",
+              "non_striker": "J Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "J Yadav",
+              "bowler": "PP Hinge",
+              "non_striker": "Dharmendrasinh Jadeja",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "J Yadav",
+                  "fielders": [
+                    {
+                      "name": "Atharva Taide"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "Sourabh Majumdar",
+              "bowler": "PP Hinge",
+              "non_striker": "Dharmendrasinh Jadeja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "Dharmendrasinh Jadeja",
+              "bowler": "PP Hinge",
+              "non_striker": "Sourabh Majumdar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "Dharmendrasinh Jadeja",
+              "bowler": "PP Hinge",
+              "non_striker": "Sourabh Majumdar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "Dharmendrasinh Jadeja",
+              "bowler": "PP Hinge",
+              "non_striker": "Sourabh Majumdar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "Sourabh Majumdar",
+              "bowler": "AR Mokhade",
+              "non_striker": "Dharmendrasinh Jadeja",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Sourabh Majumdar",
+                  "fielders": [
+                    {
+                      "name": "NN Bhute"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 195
+      }
+    }
+  ]
+}

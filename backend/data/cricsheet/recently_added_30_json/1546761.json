@@ -1,0 +1,3262 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-25",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Indore",
+    "dates": [
+      "2026-11-24"
+    ],
+    "event": {
+      "name": "Syed Mushtaq Ali Trophy",
+      "group": "Elite, Group B"
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "officials": {
+      "match_referees": [
+        "RP Srivastava"
+      ],
+      "umpires": [
+        "A Totre",
+        "K Swaroopanand"
+      ]
+    },
+    "outcome": {
+      "winner": "Haryana",
+      "by": {
+        "runs": 24
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "Ankit Kumar"
+    ],
+    "players": {
+      "Haryana": [
+        "YY Singh",
+        "Yashvardhan Dalal",
+        "Ankit Kumar",
+        "SD Jakhar",
+        "VN Kumar",
+        "Sumit Kumar",
+        "R Tewatia",
+        "K Chouhan",
+        "N Sindhu",
+        "AH Thakral",
+        "YS Chahal"
+      ],
+      "Bihar": [
+        "AA Loharuka",
+        "Ashish Kumar",
+        "Bipin Saurabh",
+        "Piyush Singh",
+        "Altamish Ashraf",
+        "Tarun Kumar Singh",
+        "R Pratap Singh",
+        "Suraj Kashyap",
+        "Mayank Kumar",
+        "VP Singh",
+        "Nawaz Khan"
+      ]
+    },
+    "registry": {
+      "people": {
+        "A Totre": "b1d7d7bc",
+        "AA Loharuka": "99300c53",
+        "AH Thakral": "0d95f92f",
+        "Altamish Ashraf": "f5fe9a33",
+        "Ankit Kumar": "9765545f",
+        "Ashish Kumar": "39e2f727",
+        "Bipin Saurabh": "4cb5e3d1",
+        "K Chouhan": "4014f320",
+        "K Swaroopanand": "aa2a4962",
+        "Mayank Kumar": "404bd4e2",
+        "N Sindhu": "3cea23da",
+        "Nawaz Khan": "1dd054e5",
+        "Piyush Singh": "afab6988",
+        "R Pratap Singh": "7700398a",
+        "R Tewatia": "39a2dfa8",
+        "RP Srivastava": "65a06de6",
+        "SD Jakhar": "ec181c76",
+        "Sumit Kumar": "8998a68f",
+        "Suraj Kashyap": "5f119c74",
+        "Tarun Kumar Singh": "6e6f4676",
+        "VN Kumar": "ff73e7f6",
+        "VP Singh": "078a8b99",
+        "YS Chahal": "57ee1fde",
+        "YY Singh": "f0a99c08",
+        "Yashvardhan Dalal": "0dc5fa25"
+      },
+      "venues": {
+        "Holkar Cricket Stadium, Indore": "354f95b9"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "club",
+    "teams": [
+      "Haryana",
+      "Bihar"
+    ],
+    "toss": {
+      "decision": "bat",
+      "winner": "Haryana"
+    },
+    "venue": "Holkar Cricket Stadium, Indore"
+  },
+  "innings": [
+    {
+      "team": "Haryana",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "YY Singh",
+              "bowler": "VP Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "YY Singh",
+              "bowler": "VP Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "VP Singh",
+              "non_striker": "YY Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "VP Singh",
+              "non_striker": "YY Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "VP Singh",
+              "non_striker": "YY Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "YY Singh",
+              "bowler": "VP Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Nawaz Khan",
+              "non_striker": "YY Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "YY Singh",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "YY Singh",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "YY Singh",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "YY Singh",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "YY Singh",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "YY Singh",
+              "bowler": "VP Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "YY Singh",
+              "bowler": "VP Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "VP Singh",
+              "non_striker": "YY Singh",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "VP Singh",
+              "non_striker": "YY Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "YY Singh",
+              "bowler": "VP Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "YY Singh",
+              "bowler": "VP Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Nawaz Khan",
+              "non_striker": "YY Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Nawaz Khan",
+              "non_striker": "YY Singh",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Nawaz Khan",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "YY Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Nawaz Khan",
+              "non_striker": "YY Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "YY Singh",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "YY Singh",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "YY Singh",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "YY Singh",
+                  "fielders": [
+                    {
+                      "name": "Piyush Singh"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Ankit Kumar",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Ankit Kumar",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Ankit Kumar",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Ankit Kumar",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Ankit Kumar",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Ankit Kumar",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Ankit Kumar",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Ankit Kumar",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Ankit Kumar",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Altamish Ashraf",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Ankit Kumar",
+              "bowler": "Altamish Ashraf",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Ankit Kumar",
+              "bowler": "Altamish Ashraf",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Ankit Kumar",
+              "bowler": "Altamish Ashraf",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Ankit Kumar",
+              "bowler": "Altamish Ashraf",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Ankit Kumar",
+              "bowler": "Altamish Ashraf",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Ankit Kumar",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Ankit Kumar",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Ankit Kumar",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Ankit Kumar",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Ankit Kumar",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "Ankit Kumar",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Ankit Kumar",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Ankit Kumar",
+              "bowler": "Mayank Kumar",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Ankit Kumar",
+              "bowler": "Altamish Ashraf",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Ankit Kumar",
+              "bowler": "Altamish Ashraf",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Ankit Kumar",
+              "bowler": "Altamish Ashraf",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Ankit Kumar",
+              "bowler": "Altamish Ashraf",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Ankit Kumar",
+              "bowler": "Altamish Ashraf",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Ankit Kumar",
+              "bowler": "Altamish Ashraf",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "R Pratap Singh",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.1",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Ankit Kumar",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Ankit Kumar",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Ankit Kumar",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "Ankit Kumar",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Ankit Kumar",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Suraj Kashyap",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Ankit Kumar",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "Ankit Kumar",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "Ankit Kumar",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Ankit Kumar",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "Ankit Kumar",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "Ankit Kumar",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "Ankit Kumar",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "Ankit Kumar",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "Ankit Kumar",
+              "bowler": "Nawaz Khan",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "Ankit Kumar",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "Ankit Kumar",
+              "bowler": "Nawaz Khan",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "VP Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "Ankit Kumar",
+              "bowler": "VP Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "VP Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "VP Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "Ankit Kumar",
+              "bowler": "VP Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "Ankit Kumar",
+              "bowler": "VP Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "Ankit Kumar",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "Ankit Kumar",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "Ankit Kumar",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Yashvardhan Dalal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "Yashvardhan Dalal",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Yashvardhan Dalal",
+                  "fielders": [
+                    {
+                      "name": "Suraj Kashyap"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "SD Jakhar",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "SD Jakhar",
+                  "fielders": [
+                    {
+                      "name": "Suraj Kashyap"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "Ankit Kumar",
+              "bowler": "VP Singh",
+              "non_striker": "VN Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "VN Kumar",
+              "bowler": "VP Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "VN Kumar",
+              "bowler": "VP Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "VN Kumar",
+                  "fielders": [
+                    {
+                      "name": "Piyush Singh"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "Sumit Kumar",
+              "bowler": "VP Singh",
+              "non_striker": "Ankit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "Ankit Kumar",
+              "bowler": "VP Singh",
+              "non_striker": "Sumit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Ankit Kumar",
+                  "fielders": [
+                    {
+                      "name": "Piyush Singh"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "R Tewatia",
+              "bowler": "VP Singh",
+              "non_striker": "Sumit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "R Tewatia",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Sumit Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "R Tewatia",
+                  "fielders": [
+                    {
+                      "name": "Bipin Saurabh"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "K Chouhan",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Sumit Kumar",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "K Chouhan",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Sumit Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "Sumit Kumar",
+              "bowler": "R Pratap Singh",
+              "non_striker": "K Chouhan",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "Sumit Kumar",
+              "bowler": "R Pratap Singh",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "K Chouhan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "K Chouhan",
+              "bowler": "R Pratap Singh",
+              "non_striker": "Sumit Kumar",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Bihar",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "AA Loharuka",
+              "bowler": "N Sindhu",
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "Ashish Kumar",
+              "bowler": "N Sindhu",
+              "non_striker": "AA Loharuka",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "AA Loharuka",
+              "bowler": "N Sindhu",
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "AA Loharuka",
+              "bowler": "N Sindhu",
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "AA Loharuka",
+              "bowler": "N Sindhu",
+              "extras": {
+                "byes": 4
+              },
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 4,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "AA Loharuka",
+              "bowler": "N Sindhu",
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "AA Loharuka",
+              "bowler": "AH Thakral",
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "AA Loharuka",
+              "bowler": "AH Thakral",
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "AA Loharuka",
+                  "fielders": [
+                    {
+                      "name": "Sumit Kumar"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "Bipin Saurabh",
+              "bowler": "AH Thakral",
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "Bipin Saurabh",
+              "bowler": "AH Thakral",
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Ashish Kumar",
+              "bowler": "AH Thakral",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "Bipin Saurabh",
+              "bowler": "AH Thakral",
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "Ashish Kumar",
+              "bowler": "N Sindhu",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Ashish Kumar",
+              "bowler": "N Sindhu",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Ashish Kumar",
+              "bowler": "N Sindhu",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Bipin Saurabh",
+              "bowler": "N Sindhu",
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Bipin Saurabh",
+              "bowler": "N Sindhu",
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Bipin Saurabh",
+              "bowler": "N Sindhu",
+              "non_striker": "Ashish Kumar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Ashish Kumar",
+              "bowler": "AH Thakral",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Ashish Kumar",
+              "bowler": "AH Thakral",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Ashish Kumar",
+              "bowler": "AH Thakral",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Ashish Kumar",
+                  "fielders": [
+                    {
+                      "name": "Yashvardhan Dalal"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "Piyush Singh",
+              "bowler": "AH Thakral",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "Bipin Saurabh",
+              "bowler": "AH Thakral",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "Piyush Singh",
+              "bowler": "AH Thakral",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Piyush Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "Piyush Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Piyush Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Bipin Saurabh",
+              "bowler": "YS Chahal",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Bipin Saurabh",
+              "bowler": "YS Chahal",
+              "extras": {
+                "byes": 1
+              },
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Piyush Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Piyush Singh",
+              "bowler": "R Tewatia",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Piyush Singh",
+              "bowler": "R Tewatia",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Piyush Singh",
+              "bowler": "R Tewatia",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Piyush Singh",
+              "bowler": "R Tewatia",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Piyush Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Bipin Saurabh",
+              "bowler": "YS Chahal",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Bipin Saurabh",
+              "bowler": "YS Chahal",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Piyush Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Piyush Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Piyush Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Piyush Singh",
+              "bowler": "R Tewatia",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Piyush Singh",
+              "bowler": "R Tewatia",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Piyush Singh",
+              "bowler": "R Tewatia",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Bipin Saurabh",
+              "bowler": "N Sindhu",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Bipin Saurabh",
+              "bowler": "N Sindhu",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Piyush Singh",
+              "bowler": "N Sindhu",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Bipin Saurabh",
+              "bowler": "N Sindhu",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Piyush Singh",
+              "bowler": "N Sindhu",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Piyush Singh",
+              "bowler": "N Sindhu",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Bipin Saurabh",
+              "bowler": "Sumit Kumar",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Bipin Saurabh",
+              "bowler": "Sumit Kumar",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Bipin Saurabh",
+              "bowler": "Sumit Kumar",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Bipin Saurabh",
+              "bowler": "Sumit Kumar",
+              "non_striker": "Piyush Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "Piyush Singh",
+              "bowler": "Sumit Kumar",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Piyush Singh",
+              "bowler": "Sumit Kumar",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Piyush Singh",
+              "bowler": "SD Jakhar",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Piyush Singh",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Altamish Ashraf",
+              "bowler": "SD Jakhar",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "Altamish Ashraf",
+              "bowler": "SD Jakhar",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Altamish Ashraf",
+              "bowler": "SD Jakhar",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Bipin Saurabh",
+              "bowler": "SD Jakhar",
+              "non_striker": "Altamish Ashraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Altamish Ashraf",
+              "bowler": "SD Jakhar",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Altamish Ashraf",
+              "bowler": "R Tewatia",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Altamish Ashraf",
+              "bowler": "R Tewatia",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "non_striker": "Altamish Ashraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "non_striker": "Altamish Ashraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Altamish Ashraf",
+              "bowler": "R Tewatia",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "non_striker": "Altamish Ashraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Altamish Ashraf",
+              "bowler": "SD Jakhar",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Altamish Ashraf",
+                  "fielders": [
+                    {
+                      "name": "AH Thakral"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Tarun Kumar Singh",
+              "bowler": "SD Jakhar",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Bipin Saurabh",
+              "bowler": "SD Jakhar",
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "Bipin Saurabh",
+              "bowler": "SD Jakhar",
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Tarun Kumar Singh",
+              "bowler": "SD Jakhar",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Bipin Saurabh",
+              "bowler": "SD Jakhar",
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Tarun Kumar Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Tarun Kumar Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "Bipin Saurabh",
+              "bowler": "YS Chahal",
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Bipin Saurabh",
+              "bowler": "YS Chahal",
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Bipin Saurabh",
+              "bowler": "YS Chahal",
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "Bipin Saurabh",
+              "bowler": "YS Chahal",
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Bipin Saurabh",
+              "bowler": "AH Thakral",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.1",
+              "batter": "Bipin Saurabh",
+              "bowler": "AH Thakral",
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "Bipin Saurabh",
+              "bowler": "AH Thakral",
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "Bipin Saurabh",
+              "bowler": "AH Thakral",
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "Tarun Kumar Singh",
+              "bowler": "AH Thakral",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Bipin Saurabh",
+              "bowler": "AH Thakral",
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "Bipin Saurabh",
+              "bowler": "AH Thakral",
+              "non_striker": "Tarun Kumar Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "Tarun Kumar Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "Tarun Kumar Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Tarun Kumar Singh",
+                  "fielders": [
+                    {
+                      "name": "K Chouhan"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "R Pratap Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "R Pratap Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "R Pratap Singh",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "R Pratap Singh",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "Suraj Kashyap",
+              "bowler": "YS Chahal",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "Suraj Kashyap",
+              "bowler": "AH Thakral",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "Suraj Kashyap",
+              "bowler": "AH Thakral",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "Suraj Kashyap",
+              "bowler": "AH Thakral",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Suraj Kashyap",
+              "bowler": "AH Thakral",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "Bipin Saurabh",
+              "bowler": "AH Thakral",
+              "non_striker": "Suraj Kashyap",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "Suraj Kashyap",
+              "bowler": "AH Thakral",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "Suraj Kashyap",
+              "bowler": "AH Thakral",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "non_striker": "Suraj Kashyap",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "Suraj Kashyap",
+              "bowler": "R Tewatia",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Suraj Kashyap",
+                  "fielders": [
+                    {
+                      "name": "Yashvardhan Dalal"
+                    }
+                  ],
+                  "kind": "stumped"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "Mayank Kumar",
+              "bowler": "R Tewatia",
+              "non_striker": "Bipin Saurabh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "Bipin Saurabh",
+              "bowler": "R Tewatia",
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "Bipin Saurabh",
+              "bowler": "Sumit Kumar",
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "Bipin Saurabh",
+              "bowler": "Sumit Kumar",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "Bipin Saurabh",
+              "bowler": "Sumit Kumar",
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "Bipin Saurabh",
+              "bowler": "Sumit Kumar",
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "Bipin Saurabh",
+              "bowler": "Sumit Kumar",
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "Bipin Saurabh",
+              "bowler": "Sumit Kumar",
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "Bipin Saurabh",
+              "bowler": "Sumit Kumar",
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "Bipin Saurabh",
+              "bowler": "SD Jakhar",
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Bipin Saurabh",
+                  "fielders": [
+                    {
+                      "name": "Yashvardhan Dalal"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "VP Singh",
+              "bowler": "SD Jakhar",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "VP Singh",
+              "bowler": "SD Jakhar",
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "VP Singh",
+                  "fielders": [
+                    {
+                      "name": "Yashvardhan Dalal"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "Nawaz Khan",
+              "bowler": "SD Jakhar",
+              "non_striker": "Mayank Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "Mayank Kumar",
+              "bowler": "SD Jakhar",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Nawaz Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "Mayank Kumar",
+              "bowler": "SD Jakhar",
+              "non_striker": "Nawaz Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Mayank Kumar",
+                  "fielders": [
+                    {
+                      "name": "K Chouhan"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 221
+      }
+    }
+  ]
+}

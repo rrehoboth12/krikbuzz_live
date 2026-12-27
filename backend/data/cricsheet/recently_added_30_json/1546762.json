@@ -1,0 +1,2672 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-25",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Mohali",
+    "dates": [
+      "2026-11-24"
+    ],
+    "event": {
+      "name": "Syed Mushtaq Ali Trophy",
+      "group": "Elite, Group C"
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "officials": {
+      "match_referees": [
+        "R Seth"
+      ],
+      "umpires": [
+        "Bhavesh Patel",
+        "P Jayapal"
+      ]
+    },
+    "outcome": {
+      "winner": "Keralam",
+      "by": {
+        "wickets": 9
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "Mohammed Azharuddeen"
+    ],
+    "players": {
+      "Assam": [
+        "PPK Saikia",
+        "AR Agarwal",
+        "Denish Das",
+        "Jitu Ali",
+        "Saahil Jain",
+        "RM Sen",
+        "Akash Sengupta",
+        "Roshan Alam",
+        "Jitumoni Kalita",
+        "Mrinmoy Dutta",
+        "A Malakar"
+      ],
+      "Keralam": [
+        "Mohammed Azharuddeen",
+        "Rohan Kunnummal",
+        "SV Samson",
+        "Vishnu Vinod",
+        "Abdul Basith",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Vaisakh Chandran",
+        "Sharafuddeen",
+        "MD Nidheesh",
+        "KM Asif"
+      ]
+    },
+    "registry": {
+      "people": {
+        "A Malakar": "2f41c981",
+        "AR Agarwal": "230d4301",
+        "Abdul Basith": "cc777ffa",
+        "Akash Sengupta": "bb3ccb17",
+        "Bhavesh Patel": "ee03dc30",
+        "Denish Das": "9cd9e3f4",
+        "Jitu Ali": "8dda536a",
+        "Jitumoni Kalita": "14857cf9",
+        "KM Asif": "798cc28e",
+        "Karthik B Nair": "3dc70ddd",
+        "MD Nidheesh": "96513a65",
+        "Mohammed Azharuddeen": "4ae89f36",
+        "Mrinmoy Dutta": "64959652",
+        "P Jayapal": "209e51e8",
+        "PPK Saikia": "53a48bc0",
+        "R Seth": "540a44ba",
+        "RM Sen": "1144c662",
+        "Rohan Kunnummal": "a6004ded",
+        "Roshan Alam": "7cc093f4",
+        "SV Samson": "a4cc73aa",
+        "Saahil Jain": "a454fa21",
+        "Salman Nizar": "47ff3985",
+        "Sharafuddeen": "518d090c",
+        "Vaisakh Chandran": "c5215e7c",
+        "Vishnu Vinod": "0494fa6e"
+      },
+      "venues": {
+        "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh": "f4fe4119"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "club",
+    "teams": [
+      "Assam",
+      "Keralam"
+    ],
+    "toss": {
+      "decision": "bat",
+      "winner": "Assam"
+    },
+    "venue": "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh"
+  },
+  "innings": [
+    {
+      "team": "Assam",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.1",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "AR Agarwal",
+              "bowler": "MD Nidheesh",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "AR Agarwal",
+              "bowler": "MD Nidheesh",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "AR Agarwal",
+              "bowler": "KM Asif",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 3,
+                "extras": 0,
+                "total": 3
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "PPK Saikia",
+              "bowler": "KM Asif",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "PPK Saikia",
+              "bowler": "KM Asif",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "AR Agarwal",
+              "bowler": "KM Asif",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "PPK Saikia",
+              "bowler": "KM Asif",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "AR Agarwal",
+              "bowler": "KM Asif",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.1",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "AR Agarwal",
+              "bowler": "MD Nidheesh",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "AR Agarwal",
+              "bowler": "MD Nidheesh",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "AR Agarwal",
+              "bowler": "MD Nidheesh",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "AR Agarwal",
+              "bowler": "KM Asif",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "PPK Saikia",
+              "bowler": "KM Asif",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "PPK Saikia",
+              "bowler": "KM Asif",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "AR Agarwal",
+              "bowler": "KM Asif",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "PPK Saikia",
+              "bowler": "KM Asif",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "AR Agarwal",
+              "bowler": "KM Asif",
+              "extras": {
+                "wides": 5
+              },
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 0,
+                "extras": 5,
+                "total": 5
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "AR Agarwal",
+              "bowler": "KM Asif",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "AR Agarwal",
+              "bowler": "KM Asif",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "AR Agarwal",
+              "bowler": "MD Nidheesh",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "PPK Saikia",
+              "bowler": "MD Nidheesh",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "AR Agarwal",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "AR Agarwal",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "AR Agarwal",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "AR Agarwal",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "AR Agarwal",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "AR Agarwal",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "PPK Saikia",
+              "bowler": "Karthik B Nair",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "AR Agarwal",
+              "bowler": "Karthik B Nair",
+              "non_striker": "PPK Saikia",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "PPK Saikia",
+              "bowler": "Karthik B Nair",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "PPK Saikia",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Denish Das",
+              "bowler": "Karthik B Nair",
+              "non_striker": "AR Agarwal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "AR Agarwal",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "AR Agarwal",
+              "bowler": "Karthik B Nair",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "AR Agarwal",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "AR Agarwal",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "AR Agarwal",
+                  "fielders": [
+                    {
+                      "name": "Karthik B Nair"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Jitu Ali",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Denish Das",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Jitu Ali",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Jitu Ali",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Jitu Ali",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Jitu Ali",
+                  "kind": "caught and bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Saahil Jain",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Denish Das",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Saahil Jain",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Denish Das",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Saahil Jain",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Denish Das",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Saahil Jain",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Saahil Jain",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Saahil Jain",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Saahil Jain",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Saahil Jain",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Denish Das",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Saahil Jain",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Saahil Jain",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Denish Das",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Saahil Jain",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "Saahil Jain",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Saahil Jain",
+                  "fielders": [
+                    {
+                      "name": "Salman Nizar"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "RM Sen",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Denish Das",
+              "bowler": "KM Asif",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "RM Sen",
+              "bowler": "KM Asif",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "RM Sen",
+              "bowler": "KM Asif",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "RM Sen",
+              "bowler": "KM Asif",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "RM Sen",
+              "bowler": "KM Asif",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Denish Das",
+              "bowler": "KM Asif",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "RM Sen",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Denish Das",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "RM Sen",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "RM Sen",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Denish Das",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Denish Das",
+              "bowler": "Vaisakh Chandran",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Denish Das",
+              "bowler": "Sharafuddeen",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Denish Das",
+              "bowler": "Sharafuddeen",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Denish Das",
+              "bowler": "Sharafuddeen",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "RM Sen",
+              "bowler": "Sharafuddeen",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Denish Das",
+              "bowler": "Sharafuddeen",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "RM Sen",
+              "bowler": "Sharafuddeen",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "RM Sen",
+              "bowler": "Abdul Basith",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "RM Sen",
+              "bowler": "Abdul Basith",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "Denish Das",
+              "bowler": "Abdul Basith",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Denish Das",
+              "bowler": "Abdul Basith",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Denish Das",
+              "bowler": "Abdul Basith",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "RM Sen",
+              "bowler": "Abdul Basith",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Denish Das",
+              "bowler": "Karthik B Nair",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "Denish Das",
+              "bowler": "Karthik B Nair",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "RM Sen",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "Denish Das",
+              "bowler": "Karthik B Nair",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "RM Sen",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "RM Sen",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "Denish Das",
+              "bowler": "Abdul Basith",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "Denish Das",
+              "bowler": "Abdul Basith",
+              "non_striker": "RM Sen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "RM Sen",
+              "bowler": "Abdul Basith",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "RM Sen",
+                  "fielders": [
+                    {
+                      "name": "Vishnu Vinod"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "Akash Sengupta",
+              "bowler": "Abdul Basith",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "Denish Das",
+              "bowler": "Abdul Basith",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "Denish Das",
+              "bowler": "Abdul Basith",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "Denish Das",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "Akash Sengupta",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "Denish Das",
+              "bowler": "Karthik B Nair",
+              "extras": {
+                "wides": 5
+              },
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 0,
+                "extras": 5,
+                "total": 5
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "Denish Das",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Akash Sengupta",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "Akash Sengupta",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "Denish Das",
+              "bowler": "Karthik B Nair",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "Akash Sengupta",
+              "bowler": "Sharafuddeen",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.1",
+              "batter": "Akash Sengupta",
+              "bowler": "Sharafuddeen",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "Akash Sengupta",
+              "bowler": "Sharafuddeen",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "Akash Sengupta",
+              "bowler": "Sharafuddeen",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "Akash Sengupta",
+              "bowler": "Sharafuddeen",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "Denish Das",
+              "bowler": "Sharafuddeen",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "Denish Das",
+              "bowler": "Sharafuddeen",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "Denish Das",
+              "bowler": "KM Asif",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "Akash Sengupta",
+              "bowler": "KM Asif",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "Denish Das",
+              "bowler": "KM Asif",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "Denish Das",
+              "bowler": "KM Asif",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "Denish Das",
+              "bowler": "KM Asif",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "Denish Das",
+              "bowler": "KM Asif",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "Akash Sengupta",
+              "bowler": "MD Nidheesh",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "Denish Das",
+              "bowler": "MD Nidheesh",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "Denish Das",
+              "bowler": "MD Nidheesh",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "Akash Sengupta",
+              "bowler": "MD Nidheesh",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "Akash Sengupta",
+              "bowler": "MD Nidheesh",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "Akash Sengupta",
+              "bowler": "MD Nidheesh",
+              "non_striker": "Denish Das",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "Denish Das",
+              "bowler": "MD Nidheesh",
+              "non_striker": "Akash Sengupta",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Keralam",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Mrinmoy Dutta",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "A Malakar",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "A Malakar",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "A Malakar",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "A Malakar",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Rohan Kunnummal",
+              "bowler": "A Malakar",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Rohan Kunnummal",
+              "bowler": "A Malakar",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "Rohan Kunnummal",
+              "bowler": "A Malakar",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Roshan Alam",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Roshan Alam",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Roshan Alam",
+              "extras": {
+                "byes": 4
+              },
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 4,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Roshan Alam",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Roshan Alam",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Roshan Alam",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Rohan Kunnummal",
+              "bowler": "A Malakar",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Rohan Kunnummal",
+              "bowler": "A Malakar",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "A Malakar",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "A Malakar",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "A Malakar",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "A Malakar",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Roshan Alam",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Roshan Alam",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Roshan Alam",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Roshan Alam",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Roshan Alam",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Roshan Alam",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Jitumoni Kalita",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Jitumoni Kalita",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Jitumoni Kalita",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Jitumoni Kalita",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Jitumoni Kalita",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Jitumoni Kalita",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Denish Das",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Denish Das",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Denish Das",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Denish Das",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Denish Das",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Denish Das",
+              "non_striker": "Rohan Kunnummal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Rohan Kunnummal",
+              "bowler": "Roshan Alam",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Rohan Kunnummal",
+                  "fielders": [
+                    {
+                      "name": "Saahil Jain"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "SV Samson",
+              "bowler": "Roshan Alam",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "SV Samson",
+              "bowler": "Roshan Alam",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Roshan Alam",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "SV Samson",
+              "bowler": "Roshan Alam",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Roshan Alam",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "SV Samson",
+              "bowler": "Akash Sengupta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Akash Sengupta",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "SV Samson",
+              "bowler": "Akash Sengupta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Akash Sengupta",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "SV Samson",
+              "bowler": "Akash Sengupta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "SV Samson",
+              "bowler": "Akash Sengupta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "A Malakar",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "A Malakar",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "SV Samson",
+              "bowler": "A Malakar",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "A Malakar",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "A Malakar",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "SV Samson",
+              "bowler": "A Malakar",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Akash Sengupta",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "SV Samson",
+              "bowler": "Akash Sengupta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "SV Samson",
+              "bowler": "Akash Sengupta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Akash Sengupta",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Akash Sengupta",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "SV Samson",
+              "bowler": "Akash Sengupta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "SV Samson",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "Mohammed Azharuddeen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Mohammed Azharuddeen",
+              "bowler": "Mrinmoy Dutta",
+              "non_striker": "SV Samson",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 166
+      }
+    }
+  ]
+}

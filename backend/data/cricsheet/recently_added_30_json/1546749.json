@@ -1,0 +1,2974 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-24",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Kolkata",
+    "dates": [
+      "2026-11-22"
+    ],
+    "event": {
+      "name": "Syed Mushtaq Ali Trophy",
+      "group": "Elite, Group D"
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "officials": {
+      "match_referees": [
+        "IR Siddiqui"
+      ],
+      "umpires": [
+        "Amit Rana",
+        "M Krishnadas"
+      ]
+    },
+    "outcome": {
+      "winner": "Hyderabad (India)",
+      "by": {
+        "wickets": 4
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "CV Milind"
+    ],
+    "players": {
+      "Uttarakhand": [
+        "TB Jaiswal",
+        "S Rawat",
+        "Aarav Mahajan",
+        "Yuvraj Chaudhary",
+        "SP Chauhan",
+        "Avneesh Sudha",
+        "Kunal Chandela",
+        "AC Ayachi",
+        "Mayank Mishra",
+        "JM Joshi",
+        "JRK Nagarkoti"
+      ],
+      "Hyderabad (India)": [
+        "Tanmay Agarwal",
+        "Aman Rao",
+        "M Abhirath Reddy",
+        "KM Himateja",
+        "Rahul Buddhi",
+        "Bhavesh Seth",
+        "PA Varma",
+        "Tanay Thyagarajan",
+        "CV Milind",
+        "Ajay Dev Goud",
+        "Rakshan Readdi"
+      ]
+    },
+    "registry": {
+      "people": {
+        "AC Ayachi": "3fe9caca",
+        "Aarav Mahajan": "f0714c6b",
+        "Ajay Dev Goud": "9d7ad127",
+        "Aman Rao": "d25e7bb5",
+        "Amit Rana": "f5db088b",
+        "Avneesh Sudha": "126e8cb3",
+        "Bhavesh Seth": "038ff851",
+        "CV Milind": "7b5b6311",
+        "IR Siddiqui": "6436f803",
+        "JM Joshi": "3689dd34",
+        "JRK Nagarkoti": "e4f696c8",
+        "KM Himateja": "7bdcc4d2",
+        "Kunal Chandela": "d38c03d4",
+        "M Abhirath Reddy": "6412d3de",
+        "M Krishnadas": "e298c588",
+        "Mayank Mishra": "de00b96c",
+        "PA Varma": "36459128",
+        "Rahul Buddhi": "70a9b353",
+        "Rakshan Readdi": "adee5bbd",
+        "S Rawat": "766a9384",
+        "SP Chauhan": "eed13805",
+        "TB Jaiswal": "355c487c",
+        "Tanay Thyagarajan": "f1809c03",
+        "Tanmay Agarwal": "e6e9b619",
+        "Yuvraj Chaudhary": "1730e08e"
+      },
+      "venues": {
+        "Jadavpur University Campus 2nd Ground, Kolkata": "d7e89a1f"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "club",
+    "teams": [
+      "Uttarakhand",
+      "Hyderabad (India)"
+    ],
+    "toss": {
+      "decision": "field",
+      "winner": "Hyderabad (India)"
+    },
+    "venue": "Jadavpur University Campus 2nd Ground, Kolkata"
+  },
+  "innings": [
+    {
+      "team": "Uttarakhand",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "TB Jaiswal",
+              "bowler": "CV Milind",
+              "non_striker": "S Rawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "TB Jaiswal",
+                  "fielders": [
+                    {
+                      "name": "Tanay Thyagarajan"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "Aarav Mahajan",
+              "bowler": "CV Milind",
+              "non_striker": "S Rawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "Aarav Mahajan",
+              "bowler": "CV Milind",
+              "non_striker": "S Rawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "Aarav Mahajan",
+              "bowler": "CV Milind",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "S Rawat",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "Aarav Mahajan",
+              "bowler": "CV Milind",
+              "non_striker": "S Rawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "S Rawat",
+              "bowler": "CV Milind",
+              "non_striker": "Aarav Mahajan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "S Rawat",
+              "bowler": "CV Milind",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Aarav Mahajan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "S Rawat",
+              "bowler": "Rakshan Readdi",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Aarav Mahajan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.1",
+              "batter": "S Rawat",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Aarav Mahajan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "S Rawat",
+                  "fielders": [
+                    {
+                      "name": "Bhavesh Seth"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Aarav Mahajan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "Aarav Mahajan",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Aarav Mahajan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Aarav Mahajan",
+              "bowler": "Rakshan Readdi",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Aarav Mahajan",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "Aarav Mahajan",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "CV Milind",
+              "non_striker": "Aarav Mahajan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "CV Milind",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Aarav Mahajan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "CV Milind",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Aarav Mahajan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Aarav Mahajan",
+              "bowler": "CV Milind",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "CV Milind",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Aarav Mahajan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "CV Milind",
+              "non_striker": "Aarav Mahajan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Aarav Mahajan",
+              "bowler": "CV Milind",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Aarav Mahajan",
+              "bowler": "CV Milind",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Aarav Mahajan",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Aarav Mahajan",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Aarav Mahajan",
+                  "fielders": [
+                    {
+                      "name": "Tanmay Agarwal"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "SP Chauhan",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "SP Chauhan",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "SP Chauhan",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "SP Chauhan",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "SP Chauhan",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "SP Chauhan",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "SP Chauhan",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "SP Chauhan",
+                  "fielders": [
+                    {
+                      "name": "Tanmay Agarwal"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Avneesh Sudha",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Ajay Dev Goud",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.1",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Avneesh Sudha",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Avneesh Sudha",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Avneesh Sudha",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Avneesh Sudha",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Avneesh Sudha",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Avneesh Sudha",
+              "bowler": "Tanay Thyagarajan",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 4,
+                "extras": 1,
+                "total": 5
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Avneesh Sudha",
+              "bowler": "Tanay Thyagarajan",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Avneesh Sudha",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Avneesh Sudha",
+              "bowler": "PA Varma",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "PA Varma",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "PA Varma",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Avneesh Sudha",
+              "bowler": "PA Varma",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Avneesh Sudha",
+              "bowler": "PA Varma",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "PA Varma",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Avneesh Sudha",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Avneesh Sudha",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Avneesh Sudha",
+              "bowler": "KM Himateja",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "KM Himateja",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "KM Himateja",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "KM Himateja",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "KM Himateja",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "KM Himateja",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Avneesh Sudha",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "Avneesh Sudha",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Avneesh Sudha",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Avneesh Sudha",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Ajay Dev Goud",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Avneesh Sudha",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "Avneesh Sudha",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Avneesh Sudha",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Avneesh Sudha",
+              "bowler": "PA Varma",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "PA Varma",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "PA Varma",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Avneesh Sudha",
+              "bowler": "PA Varma",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "PA Varma",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "PA Varma",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "Avneesh Sudha",
+              "bowler": "PA Varma",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "CV Milind",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "Avneesh Sudha",
+              "bowler": "CV Milind",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "Avneesh Sudha",
+              "bowler": "CV Milind",
+              "non_striker": "Yuvraj Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "Yuvraj Chaudhary",
+              "bowler": "CV Milind",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Yuvraj Chaudhary",
+                  "fielders": [
+                    {
+                      "name": "Aman Rao"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Kunal Chandela",
+              "bowler": "CV Milind",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Kunal Chandela",
+                  "kind": "caught and bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "AC Ayachi",
+              "bowler": "CV Milind",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "AC Ayachi",
+              "bowler": "CV Milind",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "AC Ayachi",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "Avneesh Sudha",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "AC Ayachi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "Avneesh Sudha",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "AC Ayachi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "AC Ayachi",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "Avneesh Sudha",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "AC Ayachi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "AC Ayachi",
+              "bowler": "Tanay Thyagarajan",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "AC Ayachi",
+              "bowler": "PA Varma",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "Avneesh Sudha",
+              "bowler": "PA Varma",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AC Ayachi",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "Avneesh Sudha",
+              "bowler": "PA Varma",
+              "non_striker": "AC Ayachi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "Avneesh Sudha",
+              "bowler": "PA Varma",
+              "non_striker": "AC Ayachi",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Avneesh Sudha",
+              "bowler": "PA Varma",
+              "non_striker": "AC Ayachi",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "Avneesh Sudha",
+              "bowler": "PA Varma",
+              "non_striker": "AC Ayachi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "AC Ayachi",
+              "bowler": "PA Varma",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "AC Ayachi",
+                  "fielders": [
+                    {
+                      "name": "Aman Rao"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "Avneesh Sudha",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Mayank Mishra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "Mayank Mishra",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "Mayank Mishra",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "Avneesh Sudha",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Mayank Mishra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "Mayank Mishra",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Mayank Mishra",
+                  "fielders": [
+                    {
+                      "name": "Tanmay Agarwal"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "JM Joshi",
+              "bowler": "Rakshan Readdi",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "Avneesh Sudha",
+              "bowler": "CV Milind",
+              "non_striker": "JM Joshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "JM Joshi",
+              "bowler": "CV Milind",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "Avneesh Sudha",
+              "bowler": "CV Milind",
+              "non_striker": "JM Joshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "JM Joshi",
+              "bowler": "CV Milind",
+              "non_striker": "Avneesh Sudha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "Avneesh Sudha",
+              "bowler": "CV Milind",
+              "non_striker": "JM Joshi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Avneesh Sudha",
+                  "fielders": [
+                    {
+                      "name": "M Abhirath Reddy"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "JRK Nagarkoti",
+              "bowler": "CV Milind",
+              "non_striker": "JM Joshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "JRK Nagarkoti",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "JM Joshi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "JRK Nagarkoti",
+              "bowler": "Ajay Dev Goud",
+              "non_striker": "JM Joshi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "JRK Nagarkoti",
+                  "kind": "bowled"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.7,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Hyderabad (India)",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "Tanmay Agarwal",
+              "bowler": "Mayank Mishra",
+              "non_striker": "Aman Rao",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "Tanmay Agarwal",
+              "bowler": "Mayank Mishra",
+              "non_striker": "Aman Rao",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "Tanmay Agarwal",
+              "bowler": "Mayank Mishra",
+              "non_striker": "Aman Rao",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "Tanmay Agarwal",
+              "bowler": "Mayank Mishra",
+              "non_striker": "Aman Rao",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Tanmay Agarwal",
+                  "fielders": [
+                    {
+                      "name": "Kunal Chandela"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "M Abhirath Reddy",
+              "bowler": "Mayank Mishra",
+              "non_striker": "Aman Rao",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "M Abhirath Reddy",
+              "bowler": "Mayank Mishra",
+              "non_striker": "Aman Rao",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "Aman Rao",
+              "bowler": "JM Joshi",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "Aman Rao",
+              "bowler": "JM Joshi",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Aman Rao",
+                  "fielders": [
+                    {
+                      "name": "AC Ayachi"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "KM Himateja",
+              "bowler": "JM Joshi",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "KM Himateja",
+              "bowler": "JM Joshi",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "KM Himateja",
+              "bowler": "JM Joshi",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "KM Himateja",
+              "bowler": "JM Joshi",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "M Abhirath Reddy",
+              "bowler": "Mayank Mishra",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "M Abhirath Reddy",
+              "bowler": "Mayank Mishra",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "M Abhirath Reddy",
+              "bowler": "Mayank Mishra",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "M Abhirath Reddy",
+              "bowler": "Mayank Mishra",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "KM Himateja",
+              "bowler": "Mayank Mishra",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "KM Himateja",
+              "bowler": "Mayank Mishra",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "M Abhirath Reddy",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "M Abhirath Reddy",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "M Abhirath Reddy",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "M Abhirath Reddy",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "M Abhirath Reddy",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "KM Himateja",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "KM Himateja",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "KM Himateja",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "KM Himateja",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "KM Himateja",
+              "bowler": "JM Joshi",
+              "non_striker": "M Abhirath Reddy",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "M Abhirath Reddy",
+              "bowler": "JM Joshi",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "M Abhirath Reddy",
+                  "fielders": [
+                    {
+                      "name": "Kunal Chandela"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Rahul Buddhi",
+              "bowler": "JM Joshi",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Rahul Buddhi",
+              "bowler": "JM Joshi",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Rahul Buddhi",
+              "bowler": "JM Joshi",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "KM Himateja",
+              "bowler": "JM Joshi",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "KM Himateja",
+              "bowler": "JM Joshi",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Rahul Buddhi",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Rahul Buddhi",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "KM Himateja",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "KM Himateja",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Rahul Buddhi",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "KM Himateja",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "KM Himateja",
+              "bowler": "AC Ayachi",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "KM Himateja",
+              "bowler": "AC Ayachi",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Rahul Buddhi",
+              "bowler": "AC Ayachi",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Rahul Buddhi",
+              "bowler": "AC Ayachi",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "KM Himateja",
+              "bowler": "AC Ayachi",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "KM Himateja",
+              "bowler": "AC Ayachi",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Rahul Buddhi",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "KM Himateja",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Rahul Buddhi",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "KM Himateja",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "KM Himateja",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Rahul Buddhi",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Rahul Buddhi",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "Rahul Buddhi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Rahul Buddhi",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Rahul Buddhi",
+                  "fielders": [
+                    {
+                      "name": "Avneesh Sudha"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "KM Himateja",
+              "bowler": "Mayank Mishra",
+              "non_striker": "Bhavesh Seth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Bhavesh Seth",
+              "bowler": "Mayank Mishra",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "KM Himateja",
+              "bowler": "Mayank Mishra",
+              "non_striker": "Bhavesh Seth",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "KM Himateja",
+              "bowler": "Mayank Mishra",
+              "non_striker": "Bhavesh Seth",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "KM Himateja",
+              "bowler": "Mayank Mishra",
+              "non_striker": "Bhavesh Seth",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "KM Himateja",
+              "bowler": "Mayank Mishra",
+              "non_striker": "Bhavesh Seth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "Bhavesh Seth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Bhavesh Seth",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "KM Himateja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "Bhavesh Seth",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "Bhavesh Seth",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "Bhavesh Seth",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "KM Himateja",
+              "bowler": "JRK Nagarkoti",
+              "non_striker": "Bhavesh Seth",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "KM Himateja",
+                  "fielders": [
+                    {
+                      "name": "Avneesh Sudha"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Bhavesh Seth",
+              "bowler": "Mayank Mishra",
+              "non_striker": "PA Varma",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Bhavesh Seth",
+              "bowler": "Mayank Mishra",
+              "non_striker": "PA Varma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "PA Varma",
+              "bowler": "Mayank Mishra",
+              "non_striker": "Bhavesh Seth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "Bhavesh Seth",
+              "bowler": "Mayank Mishra",
+              "non_striker": "PA Varma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Bhavesh Seth",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Tanay Thyagarajan",
+              "bowler": "Mayank Mishra",
+              "non_striker": "PA Varma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Tanay Thyagarajan",
+              "bowler": "Mayank Mishra",
+              "non_striker": "PA Varma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Tanay Thyagarajan",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "PA Varma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Tanay Thyagarajan",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "PA Varma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "PA Varma",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "Tanay Thyagarajan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Tanay Thyagarajan",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "PA Varma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "PA Varma",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "Tanay Thyagarajan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "PA Varma",
+              "bowler": "Avneesh Sudha",
+              "non_striker": "Tanay Thyagarajan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "PA Varma",
+              "bowler": "Kunal Chandela",
+              "non_striker": "Tanay Thyagarajan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "PA Varma",
+              "bowler": "Kunal Chandela",
+              "non_striker": "Tanay Thyagarajan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "Tanay Thyagarajan",
+              "bowler": "Kunal Chandela",
+              "non_striker": "PA Varma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "PA Varma",
+              "bowler": "Kunal Chandela",
+              "non_striker": "Tanay Thyagarajan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Tanay Thyagarajan",
+              "bowler": "Kunal Chandela",
+              "non_striker": "PA Varma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "PA Varma",
+              "bowler": "Kunal Chandela",
+              "non_striker": "Tanay Thyagarajan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "PA Varma",
+              "bowler": "AC Ayachi",
+              "non_striker": "Tanay Thyagarajan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "PA Varma",
+              "bowler": "AC Ayachi",
+              "non_striker": "Tanay Thyagarajan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "Tanay Thyagarajan",
+              "bowler": "AC Ayachi",
+              "non_striker": "PA Varma",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.7,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 147
+      }
+    }
+  ]
+}

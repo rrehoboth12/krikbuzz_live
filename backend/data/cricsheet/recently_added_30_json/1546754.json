@@ -1,0 +1,2525 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-25",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Mumbai",
+    "dates": [
+      "2026-11-24"
+    ],
+    "event": {
+      "name": "Syed Mushtaq Ali Trophy",
+      "group": "Elite, Group A"
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "officials": {
+      "match_referees": [
+        "A Bali"
+      ],
+      "umpires": [
+        "K Kelkar",
+        "T Ematty"
+      ]
+    },
+    "outcome": {
+      "winner": "Bengal",
+      "by": {
+        "runs": 93
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "Karan Lal"
+    ],
+    "players": {
+      "Bengal": [
+        "Abishek Porel",
+        "SK Gharami",
+        "AR Easwaran",
+        "Karan Lal",
+        "Rishabh Chaudhary",
+        "S Habib Gandhi",
+        "Pradipta Pramanik",
+        "Mohammed Shami",
+        "Mukesh Kumar",
+        "Sayan Ghosh",
+        "Akhilesh Yadav"
+      ],
+      "Uttar Pradesh": [
+        "D Joshi",
+        "KS Sharma",
+        "Adarsh Singh",
+        "Sameer Rizvi",
+        "Abhishek Goswami",
+        "Aryan Juyal",
+        "PR Veer",
+        "B Kumar",
+        "Kuldeep Yadav",
+        "Shivam Mavi",
+        "Yash Dayal"
+      ]
+    },
+    "registry": {
+      "people": {
+        "A Bali": "782b2195",
+        "AR Easwaran": "10b58586",
+        "Abhishek Goswami": "53c5c146",
+        "Abishek Porel": "ad3b6e95",
+        "Adarsh Singh": "fe04825d",
+        "Akhilesh Yadav": "c452d7a6",
+        "Aryan Juyal": "5f2732f7",
+        "B Kumar": "2e81a32d",
+        "D Joshi": "989006c5",
+        "K Kelkar": "1d88908d",
+        "KS Sharma": "39ed0d2f",
+        "Karan Lal": "72147266",
+        "Kuldeep Yadav": "8d2c70ad",
+        "Mohammed Shami": "8cf9814c",
+        "Mukesh Kumar": "2cffab74",
+        "PR Veer": "e148e6bd",
+        "Pradipta Pramanik": "24e3f53e",
+        "Rishabh Chaudhary": "2b5d1312",
+        "S Habib Gandhi": "ee96e425",
+        "SK Gharami": "f7220198",
+        "Sameer Rizvi": "f89d3b11",
+        "Sayan Ghosh": "d4b8ea98",
+        "Shivam Mavi": "c38d3503",
+        "T Ematty": "e995f8e9",
+        "Yash Dayal": "7210d461"
+      },
+      "venues": {
+        "Bandra Kurla Complex, Mumbai": "4fbc052d"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "club",
+    "teams": [
+      "Bengal",
+      "Uttar Pradesh"
+    ],
+    "toss": {
+      "decision": "field",
+      "winner": "Uttar Pradesh"
+    },
+    "venue": "Bandra Kurla Complex, Mumbai"
+  },
+  "innings": [
+    {
+      "team": "Bengal",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "Abishek Porel",
+              "bowler": "B Kumar",
+              "non_striker": "SK Gharami",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "Abishek Porel",
+              "bowler": "B Kumar",
+              "non_striker": "SK Gharami",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "SK Gharami",
+              "bowler": "B Kumar",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "Abishek Porel",
+              "bowler": "B Kumar",
+              "non_striker": "SK Gharami",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "Abishek Porel",
+              "bowler": "B Kumar",
+              "non_striker": "SK Gharami",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "Abishek Porel",
+              "bowler": "B Kumar",
+              "non_striker": "SK Gharami",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "Abishek Porel",
+              "bowler": "Yash Dayal",
+              "non_striker": "SK Gharami",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "SK Gharami",
+              "bowler": "Yash Dayal",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "SK Gharami",
+              "bowler": "Yash Dayal",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "SK Gharami",
+              "bowler": "Yash Dayal",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Abishek Porel",
+              "bowler": "Yash Dayal",
+              "non_striker": "SK Gharami",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "Abishek Porel",
+              "bowler": "Yash Dayal",
+              "non_striker": "SK Gharami",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "SK Gharami",
+              "bowler": "Shivam Mavi",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "SK Gharami",
+                  "fielders": [
+                    {
+                      "name": "Aryan Juyal"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "AR Easwaran",
+              "bowler": "Shivam Mavi",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Abishek Porel",
+              "bowler": "Shivam Mavi",
+              "non_striker": "AR Easwaran",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Abishek Porel",
+              "bowler": "Shivam Mavi",
+              "non_striker": "AR Easwaran",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Abishek Porel",
+              "bowler": "Shivam Mavi",
+              "non_striker": "AR Easwaran",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Abishek Porel",
+              "bowler": "Shivam Mavi",
+              "non_striker": "AR Easwaran",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "AR Easwaran",
+              "bowler": "Yash Dayal",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.1",
+              "batter": "AR Easwaran",
+              "bowler": "Yash Dayal",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "AR Easwaran",
+              "bowler": "Yash Dayal",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "AR Easwaran",
+              "bowler": "Yash Dayal",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "AR Easwaran",
+              "bowler": "Yash Dayal",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "AR Easwaran",
+              "bowler": "Yash Dayal",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "AR Easwaran",
+              "bowler": "Yash Dayal",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "Abishek Porel",
+              "bowler": "Yash Dayal",
+              "non_striker": "AR Easwaran",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "AR Easwaran",
+              "bowler": "PR Veer",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "Abishek Porel",
+              "bowler": "PR Veer",
+              "non_striker": "AR Easwaran",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Abishek Porel",
+              "bowler": "PR Veer",
+              "non_striker": "AR Easwaran",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Abishek Porel",
+              "bowler": "PR Veer",
+              "non_striker": "AR Easwaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "AR Easwaran",
+              "bowler": "PR Veer",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "AR Easwaran",
+              "bowler": "PR Veer",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "AR Easwaran",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "AR Easwaran",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Abishek Porel",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "AR Easwaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "AR Easwaran",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "AR Easwaran",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "AR Easwaran",
+                  "fielders": [
+                    {
+                      "name": "Sameer Rizvi"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Karan Lal",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Karan Lal",
+              "bowler": "PR Veer",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Abishek Porel",
+              "bowler": "PR Veer",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Karan Lal",
+              "bowler": "PR Veer",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Abishek Porel",
+              "bowler": "PR Veer",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Karan Lal",
+              "bowler": "PR Veer",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Abishek Porel",
+              "bowler": "PR Veer",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Abishek Porel",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Abishek Porel",
+              "bowler": "Kuldeep Yadav",
+              "extras": {
+                "byes": 2
+              },
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Abishek Porel",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Karan Lal",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Karan Lal",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Karan Lal",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Abishek Porel",
+              "bowler": "PR Veer",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Karan Lal",
+              "bowler": "PR Veer",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Karan Lal",
+              "bowler": "PR Veer",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Abishek Porel",
+              "bowler": "PR Veer",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Karan Lal",
+              "bowler": "PR Veer",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Abishek Porel",
+              "bowler": "PR Veer",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Karan Lal",
+              "bowler": "Shivam Mavi",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 4,
+                "extras": 1,
+                "total": 5
+              }
+            },
+            {
+              "actual_delivery": "9.1",
+              "batter": "Karan Lal",
+              "bowler": "D Joshi",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Abishek Porel",
+              "replacements": {
+                "role": [
+                  {
+                    "in": "D Joshi",
+                    "out": "Shivam Mavi",
+                    "reason": "unknown",
+                    "role": "bowler"
+                  }
+                ]
+              },
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.1",
+              "batter": "Karan Lal",
+              "bowler": "D Joshi",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Karan Lal",
+              "bowler": "D Joshi",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Abishek Porel",
+              "bowler": "D Joshi",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Abishek Porel",
+              "bowler": "D Joshi",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "Karan Lal",
+              "bowler": "D Joshi",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Abishek Porel",
+              "bowler": "D Joshi",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 1,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Karan Lal",
+              "bowler": "D Joshi",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Abishek Porel",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Karan Lal",
+              "bowler": "Kuldeep Yadav",
+              "extras": {
+                "byes": 1
+              },
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "Abishek Porel",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Karan Lal",
+              "bowler": "Kuldeep Yadav",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Karan Lal",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Karan Lal",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Abishek Porel",
+              "bowler": "Kuldeep Yadav",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Abishek Porel",
+              "bowler": "B Kumar",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 6,
+                "extras": 1,
+                "total": 7
+              }
+            },
+            {
+              "actual_delivery": "11.1",
+              "batter": "Abishek Porel",
+              "bowler": "B Kumar",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Abishek Porel",
+              "bowler": "B Kumar",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Karan Lal",
+              "bowler": "B Kumar",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Karan Lal",
+              "bowler": "B Kumar",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Karan Lal",
+              "bowler": "B Kumar",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Karan Lal",
+              "bowler": "B Kumar",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Karan Lal",
+              "bowler": "B Kumar",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Karan Lal",
+              "bowler": "Yash Dayal",
+              "non_striker": "Abishek Porel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Abishek Porel",
+              "bowler": "Yash Dayal",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Abishek Porel",
+              "bowler": "Yash Dayal",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "Abishek Porel",
+              "bowler": "Yash Dayal",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Abishek Porel",
+              "bowler": "Yash Dayal",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Abishek Porel",
+                  "fielders": [
+                    {
+                      "name": "PR Veer"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Rishabh Chaudhary",
+              "bowler": "Yash Dayal",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Karan Lal",
+              "bowler": "B Kumar",
+              "non_striker": "Rishabh Chaudhary",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Rishabh Chaudhary",
+              "bowler": "B Kumar",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "Rishabh Chaudhary",
+              "bowler": "B Kumar",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Rishabh Chaudhary",
+              "bowler": "B Kumar",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Rishabh Chaudhary",
+              "bowler": "B Kumar",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "Karan Lal",
+              "bowler": "B Kumar",
+              "non_striker": "Rishabh Chaudhary",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Rishabh Chaudhary",
+              "bowler": "D Joshi",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "Rishabh Chaudhary",
+              "bowler": "D Joshi",
+              "non_striker": "Karan Lal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "Karan Lal",
+              "bowler": "D Joshi",
+              "non_striker": "Rishabh Chaudhary",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "Karan Lal",
+              "bowler": "D Joshi",
+              "non_striker": "Rishabh Chaudhary",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Karan Lal",
+              "bowler": "D Joshi",
+              "non_striker": "Rishabh Chaudhary",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "Karan Lal",
+              "bowler": "D Joshi",
+              "non_striker": "Rishabh Chaudhary",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 4.3,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Uttar Pradesh",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "D Joshi",
+              "bowler": "Mohammed Shami",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "D Joshi",
+              "bowler": "Mohammed Shami",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "D Joshi",
+              "bowler": "Mohammed Shami",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "KS Sharma",
+              "bowler": "Mohammed Shami",
+              "non_striker": "D Joshi",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "KS Sharma",
+              "bowler": "Mohammed Shami",
+              "non_striker": "D Joshi",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "KS Sharma",
+              "bowler": "Mohammed Shami",
+              "extras": {
+                "wides": 5
+              },
+              "non_striker": "D Joshi",
+              "runs": {
+                "batter": 0,
+                "extras": 5,
+                "total": 5
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "KS Sharma",
+              "bowler": "Mohammed Shami",
+              "non_striker": "D Joshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "KS Sharma",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "D Joshi",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "KS Sharma",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "D Joshi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "D Joshi",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "D Joshi",
+                  "fielders": [
+                    {
+                      "name": "Abishek Porel"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "Adarsh Singh",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Adarsh Singh",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "Adarsh Singh",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "KS Sharma",
+              "bowler": "Mohammed Shami",
+              "non_striker": "Adarsh Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Adarsh Singh",
+              "bowler": "Mohammed Shami",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Adarsh Singh",
+              "bowler": "Mohammed Shami",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "KS Sharma",
+              "bowler": "Mohammed Shami",
+              "non_striker": "Adarsh Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Adarsh Singh",
+              "bowler": "Mohammed Shami",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Adarsh Singh",
+              "bowler": "Mohammed Shami",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Adarsh Singh",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Adarsh Singh",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Adarsh Singh",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "KS Sharma",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "Adarsh Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "Adarsh Singh",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "KS Sharma",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "Adarsh Singh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Adarsh Singh",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "KS Sharma",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "Adarsh Singh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Adarsh Singh",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Adarsh Singh",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Adarsh Singh",
+                  "fielders": [
+                    {
+                      "name": "SK Gharami"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Sameer Rizvi",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "KS Sharma",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "Sameer Rizvi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Sameer Rizvi",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "KS Sharma",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "Sameer Rizvi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Sameer Rizvi",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Sameer Rizvi",
+                  "fielders": [
+                    {
+                      "name": "AR Easwaran"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Abhishek Goswami",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Abhishek Goswami",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Abhishek Goswami",
+                  "fielders": [
+                    {
+                      "name": "SK Gharami"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Aryan Juyal",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Aryan Juyal",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Aryan Juyal",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "KS Sharma",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "Aryan Juyal",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "KS Sharma",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "Aryan Juyal",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Aryan Juyal",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Aryan Juyal",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Aryan Juyal",
+                  "fielders": [
+                    {
+                      "name": "SK Gharami"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "KS Sharma",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "PR Veer",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "PR Veer",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "PR Veer",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "KS Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "KS Sharma",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "PR Veer",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "KS Sharma",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "PR Veer",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "KS Sharma",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "PR Veer",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "KS Sharma",
+                  "fielders": [
+                    {
+                      "name": "Rishabh Chaudhary"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "PR Veer",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "B Kumar",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "PR Veer",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "PR Veer",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "B Kumar",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "PR Veer",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "B Kumar",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "PR Veer",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "PR Veer",
+              "bowler": "Akhilesh Yadav",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "B Kumar",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "PR Veer",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "PR Veer",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "B Kumar",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "PR Veer",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "PR Veer",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "PR Veer",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "PR Veer",
+                  "fielders": [
+                    {
+                      "name": "S Habib Gandhi"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "B Kumar",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "B Kumar",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "B Kumar",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Pradipta Pramanik",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "B Kumar",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "B Kumar",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "B Kumar",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "B Kumar",
+              "bowler": "Sayan Ghosh",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "B Kumar",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "B Kumar",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "B Kumar",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "B Kumar",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "B Kumar",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "B Kumar",
+              "bowler": "Mohammed Shami",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Mohammed Shami",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Mohammed Shami",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "B Kumar",
+              "bowler": "Mohammed Shami",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Mohammed Shami",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Mohammed Shami",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "B Kumar",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "B Kumar",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "Kuldeep Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "Kuldeep Yadav",
+              "bowler": "Mukesh Kumar",
+              "non_striker": "B Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 4.3,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 15,
+        "runs": 202
+      }
+    }
+  ]
+}

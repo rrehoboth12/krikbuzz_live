@@ -1,0 +1,2982 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-23",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Dimapur",
+    "dates": [
+      "2026-11-20"
+    ],
+    "event": {
+      "name": "Syed Mushtaq Ali Trophy",
+      "group": "Plate"
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "officials": {
+      "match_referees": [
+        "WA Mota"
+      ],
+      "umpires": [
+        "KN Ramesh",
+        "S Shankar"
+      ]
+    },
+    "outcome": {
+      "winner": "Services",
+      "by": {
+        "wickets": 6
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "Mohit Ahlawat"
+    ],
+    "players": {
+      "Nagaland": [
+        "TH Zhimo",
+        "Hokaito Zhimomi",
+        "Sedezhalie Rupero",
+        "Rongsen Jonathan",
+        "Chetan Bist",
+        "Joshua Ozukum",
+        "Nagaho Chishi",
+        "Imliwati Lemtur",
+        "AA Yeptho",
+        "N Rupreo",
+        "AS Gupta"
+      ],
+      "Services": [
+        "KR Pathak",
+        "Suraj Vashisht",
+        "Arun Kumar",
+        "Mohit Ahlawat",
+        "Nakul Sharma",
+        "Mohit Jangra",
+        "AP Sharma",
+        "AA Bamal",
+        "Mohit Kumar",
+        "P Raj Bahadur",
+        "AK Shukla"
+      ]
+    },
+    "registry": {
+      "people": {
+        "AA Bamal": "6a58e069",
+        "AA Yeptho": "f95306b4",
+        "AK Shukla": "2bbb4244",
+        "AP Sharma": "12f75dbd",
+        "AS Gupta": "1f022416",
+        "Arun Kumar": "8b8eefb4",
+        "Chetan Bist": "cf9d3356",
+        "Hokaito Zhimomi": "96477053",
+        "Imliwati Lemtur": "76a33e00",
+        "Joshua Ozukum": "b13c506b",
+        "KN Ramesh": "42f3390c",
+        "KR Pathak": "b6f4a655",
+        "Mohit Ahlawat": "791b8fac",
+        "Mohit Jangra": "4052ab5c",
+        "Mohit Kumar": "caabc8e4",
+        "N Rupreo": "3515cb4e",
+        "Nagaho Chishi": "5b4d1d4e",
+        "Nakul Sharma": "f5cf7ae0",
+        "P Raj Bahadur": "b665b8cf",
+        "Rongsen Jonathan": "d4753890",
+        "S Shankar": "92671859",
+        "Sedezhalie Rupero": "e49574d6",
+        "Suraj Vashisht": "7f61c403",
+        "TH Zhimo": "b5c5dd26",
+        "WA Mota": "3dba85c2"
+      },
+      "venues": {
+        "Sovima Cricket Ground": "988bdafd"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "club",
+    "teams": [
+      "Nagaland",
+      "Services"
+    ],
+    "toss": {
+      "decision": "bat",
+      "winner": "Nagaland"
+    },
+    "venue": "Sovima Cricket Ground"
+  },
+  "innings": [
+    {
+      "team": "Nagaland",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "TH Zhimo",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Hokaito Zhimomi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "TH Zhimo",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "Sedezhalie Rupero",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Hokaito Zhimomi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "Hokaito Zhimomi",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "Hokaito Zhimomi",
+              "bowler": "P Raj Bahadur",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "Sedezhalie Rupero",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Hokaito Zhimomi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "Sedezhalie Rupero",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Hokaito Zhimomi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "Hokaito Zhimomi",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "Hokaito Zhimomi",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "Hokaito Zhimomi",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "Hokaito Zhimomi",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Hokaito Zhimomi",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "Hokaito Zhimomi",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "Hokaito Zhimomi",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Hokaito Zhimomi",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Hokaito Zhimomi",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Rongsen Jonathan",
+              "bowler": "P Raj Bahadur",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Rongsen Jonathan",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Rongsen Jonathan",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Rongsen Jonathan",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Rongsen Jonathan",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Sedezhalie Rupero",
+              "bowler": "AP Sharma",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.1",
+              "batter": "Sedezhalie Rupero",
+              "bowler": "AP Sharma",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Sedezhalie Rupero",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Sedezhalie Rupero",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Sedezhalie Rupero",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Sedezhalie Rupero",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Sedezhalie Rupero",
+              "bowler": "AP Sharma",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Sedezhalie Rupero",
+              "bowler": "AP Sharma",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Sedezhalie Rupero",
+              "bowler": "AP Sharma",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Sedezhalie Rupero",
+              "bowler": "AP Sharma",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Sedezhalie Rupero",
+                  "fielders": [
+                    {
+                      "name": "Suraj Vashisht"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Chetan Bist",
+              "bowler": "AP Sharma",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Chetan Bist",
+              "bowler": "AA Bamal",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Chetan Bist",
+              "bowler": "AA Bamal",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Chetan Bist",
+              "bowler": "AA Bamal",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Chetan Bist",
+              "bowler": "AA Bamal",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Chetan Bist",
+              "bowler": "AA Bamal",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AK Shukla",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AK Shukla",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Chetan Bist",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AK Shukla",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Chetan Bist",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Chetan Bist",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AK Shukla",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Chetan Bist",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AK Shukla",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Chetan Bist",
+              "bowler": "AK Shukla",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Chetan Bist",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "Chetan Bist",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AK Shukla",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Chetan Bist",
+              "bowler": "AA Bamal",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "Chetan Bist",
+              "bowler": "AA Bamal",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Chetan Bist",
+              "bowler": "AA Bamal",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Chetan Bist",
+              "bowler": "AP Sharma",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Chetan Bist",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AK Shukla",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Chetan Bist",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AK Shukla",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Chetan Bist",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Chetan Bist",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Chetan Bist",
+              "bowler": "AP Sharma",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Chetan Bist",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Chetan Bist",
+              "bowler": "AP Sharma",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Chetan Bist",
+                  "fielders": [
+                    {
+                      "name": "AA Bamal"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Joshua Ozukum",
+              "bowler": "AP Sharma",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AP Sharma",
+              "non_striker": "Joshua Ozukum",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AK Shukla",
+              "non_striker": "Joshua Ozukum",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "Joshua Ozukum",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "Joshua Ozukum",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AK Shukla",
+              "non_striker": "Joshua Ozukum",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Joshua Ozukum",
+              "bowler": "AK Shukla",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AK Shukla",
+              "non_striker": "Joshua Ozukum",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Joshua Ozukum",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Joshua Ozukum",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Joshua Ozukum",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "Joshua Ozukum",
+              "bowler": "AA Bamal",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "Rongsen Jonathan",
+              "bowler": "AA Bamal",
+              "non_striker": "Joshua Ozukum",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "Joshua Ozukum",
+              "bowler": "AA Bamal",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "Joshua Ozukum",
+              "bowler": "AA Bamal",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "Joshua Ozukum",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "Joshua Ozukum",
+              "bowler": "P Raj Bahadur",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "Joshua Ozukum",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Joshua Ozukum",
+                  "fielders": [
+                    {
+                      "name": "KR Pathak"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "Nagaho Chishi",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Nagaho Chishi",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "Nagaho Chishi",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "Nagaho Chishi",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Jangra",
+              "non_striker": "Nagaho Chishi",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Jangra",
+              "non_striker": "Nagaho Chishi",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Jangra",
+              "non_striker": "Nagaho Chishi",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "Nagaho Chishi",
+              "bowler": "Mohit Jangra",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "Nagaho Chishi",
+              "bowler": "Mohit Jangra",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "Nagaho Chishi",
+              "bowler": "Mohit Jangra",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Nagaho Chishi",
+                  "kind": "run out"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Jangra",
+              "non_striker": "Imliwati Lemtur",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Jangra",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Imliwati Lemtur",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Jangra",
+              "non_striker": "Imliwati Lemtur",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "Rongsen Jonathan",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Imliwati Lemtur",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "Imliwati Lemtur",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "Rongsen Jonathan",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Imliwati Lemtur",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "Imliwati Lemtur",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "Rongsen Jonathan",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Imliwati Lemtur",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "Imliwati Lemtur",
+              "bowler": "P Raj Bahadur",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "Imliwati Lemtur",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Imliwati Lemtur",
+                  "fielders": [
+                    {
+                      "name": "AA Bamal"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "AA Yeptho",
+              "bowler": "Mohit Kumar",
+              "non_striker": "Rongsen Jonathan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Kumar",
+              "non_striker": "AA Yeptho",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Kumar",
+              "non_striker": "AA Yeptho",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Kumar",
+              "non_striker": "AA Yeptho",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Kumar",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "AA Yeptho",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "Rongsen Jonathan",
+              "bowler": "Mohit Kumar",
+              "non_striker": "AA Yeptho",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Services",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "KR Pathak",
+              "bowler": "Rongsen Jonathan",
+              "non_striker": "Suraj Vashisht",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "KR Pathak",
+              "bowler": "Rongsen Jonathan",
+              "non_striker": "Suraj Vashisht",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "KR Pathak",
+              "bowler": "Rongsen Jonathan",
+              "non_striker": "Suraj Vashisht",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "KR Pathak",
+              "bowler": "Rongsen Jonathan",
+              "non_striker": "Suraj Vashisht",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "Suraj Vashisht",
+              "bowler": "Rongsen Jonathan",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "KR Pathak",
+              "bowler": "Rongsen Jonathan",
+              "non_striker": "Suraj Vashisht",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "Suraj Vashisht",
+              "bowler": "AS Gupta",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "Suraj Vashisht",
+              "bowler": "AS Gupta",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "Suraj Vashisht",
+              "bowler": "AS Gupta",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "Suraj Vashisht",
+              "bowler": "AS Gupta",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "Suraj Vashisht",
+              "bowler": "AS Gupta",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "KR Pathak",
+              "bowler": "AS Gupta",
+              "non_striker": "Suraj Vashisht",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "KR Pathak",
+              "bowler": "AS Gupta",
+              "non_striker": "Suraj Vashisht",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "Suraj Vashisht",
+              "bowler": "AA Yeptho",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Suraj Vashisht",
+              "bowler": "AA Yeptho",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Suraj Vashisht",
+              "bowler": "AA Yeptho",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Suraj Vashisht",
+              "bowler": "AA Yeptho",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Suraj Vashisht",
+              "bowler": "AA Yeptho",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Suraj Vashisht",
+              "bowler": "AA Yeptho",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Suraj Vashisht",
+              "bowler": "AS Gupta",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Suraj Vashisht",
+              "bowler": "AS Gupta",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Suraj Vashisht",
+              "bowler": "AS Gupta",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "Suraj Vashisht",
+              "bowler": "AS Gupta",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "KR Pathak",
+              "bowler": "AS Gupta",
+              "non_striker": "Suraj Vashisht",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "Suraj Vashisht",
+              "bowler": "AS Gupta",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Suraj Vashisht",
+                  "kind": "bowled"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "KR Pathak",
+              "bowler": "AA Yeptho",
+              "non_striker": "Arun Kumar",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "KR Pathak",
+              "bowler": "AA Yeptho",
+              "non_striker": "Arun Kumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Arun Kumar",
+              "bowler": "AA Yeptho",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Arun Kumar",
+                  "kind": "caught and bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Mohit Ahlawat",
+              "bowler": "AA Yeptho",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Mohit Ahlawat",
+              "bowler": "AA Yeptho",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Mohit Ahlawat",
+              "bowler": "AA Yeptho",
+              "non_striker": "KR Pathak",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "KR Pathak",
+              "bowler": "AS Gupta",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "KR Pathak",
+              "bowler": "AS Gupta",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "KR Pathak",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Nakul Sharma",
+              "bowler": "AS Gupta",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Nakul Sharma",
+              "bowler": "AS Gupta",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Nakul Sharma",
+              "bowler": "AS Gupta",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Mohit Ahlawat",
+              "bowler": "AS Gupta",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Nakul Sharma",
+              "bowler": "Nagaho Chishi",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Nakul Sharma",
+              "bowler": "Nagaho Chishi",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Nagaho Chishi",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Nagaho Chishi",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Nagaho Chishi",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Nakul Sharma",
+              "bowler": "Nagaho Chishi",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Nakul Sharma",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Nakul Sharma",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Nakul Sharma",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Nagaho Chishi",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Nagaho Chishi",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Nagaho Chishi",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Nakul Sharma",
+              "bowler": "Nagaho Chishi",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Nagaho Chishi",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Nakul Sharma",
+              "bowler": "Nagaho Chishi",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Nakul Sharma",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "Nakul Sharma",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Mohit Ahlawat",
+              "bowler": "N Rupreo",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Mohit Ahlawat",
+              "bowler": "N Rupreo",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "Mohit Ahlawat",
+              "bowler": "N Rupreo",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Mohit Ahlawat",
+              "bowler": "N Rupreo",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Mohit Ahlawat",
+              "bowler": "N Rupreo",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Nakul Sharma",
+              "bowler": "N Rupreo",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Nakul Sharma",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "Nakul Sharma",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Nakul Sharma",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Nakul Sharma",
+              "bowler": "Imliwati Lemtur",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Mohit Ahlawat",
+              "bowler": "N Rupreo",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Mohit Ahlawat",
+              "bowler": "N Rupreo",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "Mohit Ahlawat",
+              "bowler": "N Rupreo",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "Mohit Ahlawat",
+              "bowler": "N Rupreo",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Nakul Sharma",
+              "bowler": "N Rupreo",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Nakul Sharma",
+              "bowler": "N Rupreo",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Nakul Sharma",
+              "bowler": "Rongsen Jonathan",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Nakul Sharma",
+              "bowler": "Rongsen Jonathan",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "Nakul Sharma",
+              "bowler": "Rongsen Jonathan",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Nakul Sharma",
+              "bowler": "Rongsen Jonathan",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Mohit Ahlawat",
+              "bowler": "Rongsen Jonathan",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "Nakul Sharma",
+              "bowler": "Rongsen Jonathan",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Mohit Ahlawat",
+              "bowler": "AA Yeptho",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "Mohit Ahlawat",
+              "bowler": "AA Yeptho",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "Nakul Sharma",
+              "bowler": "AA Yeptho",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "Nakul Sharma",
+              "bowler": "AA Yeptho",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Mohit Ahlawat",
+              "bowler": "AA Yeptho",
+              "non_striker": "Nakul Sharma",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "Nakul Sharma",
+              "bowler": "AA Yeptho",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Nakul Sharma",
+                  "fielders": [
+                    {
+                      "name": "Joshua Ozukum"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "Mohit Ahlawat",
+              "bowler": "AS Gupta",
+              "non_striker": "Mohit Jangra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "Mohit Ahlawat",
+              "bowler": "AS Gupta",
+              "non_striker": "Mohit Jangra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "Mohit Jangra",
+              "bowler": "AS Gupta",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "Mohit Jangra",
+              "bowler": "AS Gupta",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "Mohit Ahlawat",
+              "bowler": "AS Gupta",
+              "non_striker": "Mohit Jangra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "Mohit Ahlawat",
+              "bowler": "AS Gupta",
+              "non_striker": "Mohit Jangra",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "Mohit Jangra",
+              "bowler": "AA Yeptho",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "Mohit Jangra",
+              "bowler": "AA Yeptho",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "Mohit Jangra",
+              "bowler": "AA Yeptho",
+              "non_striker": "Mohit Ahlawat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Mohit Ahlawat",
+              "bowler": "AA Yeptho",
+              "non_striker": "Mohit Jangra",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 135
+      }
+    }
+  ]
+}

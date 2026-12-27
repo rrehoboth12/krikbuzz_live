@@ -1,0 +1,69 @@
+// Matches & Balls
+app.get('/api/matches', async (_req, res) => {
+  const { rows } = await pool.query(
+    `SELECT * FROM matches
+     ORDER BY CASE WHEN status = 'live' THEN 0 ELSE 1 END, id DESC
+     LIMIT 100`
+  );
+  res.json({ matches: rows });
+});
+
+app.get('/api/matches/search', async (req, res) => {
+  try {
+    const q = String(req.query.q || '').trim();
+    const status = String(req.query.status || '').trim();
+
+    const params = [];
+    const clauses = [];
+
+    if (q) {
+      params.push(`%${q}%`);
+      clauses.push(
+        `(title ILIKE $${params.length} OR team_a ILIKE $${params.length} OR team_b ILIKE $${params.length})`
+      );
+    }
+    if (status) {
+      params.push(status);
+      clauses.push(`status = $${params.length}`);
+    }
+
+    const where = clauses.length ? `WHERE ${clauses.join(' AND ')}` : '';
+    const { rows } = await pool.query(
+      `SELECT id, title, team_a, team_b, status, current_innings, last_seq
+       FROM matches
+       ${where}
+       ORDER BY CASE WHEN status = 'live' THEN 0 ELSE 1 END, id DESC
+       LIMIT 50`,
+      params
+    );
+
+    res.json({ matches: rows });
+  } catch (err) {
+    console.error('Match search error:', err);
+    res.status(500).json({ error: 'Failed to search matches' });
+  }
+});
+
+app.get('/api/matches/:id/replay', async (req, res) => {
+  try {
+    const { rows: [match] } = await pool.query(
+      'SELECT * FROM matches WHERE id = $1',
+      [req.params.id]
+    );
+    if (!match) return res.status(404).json({ error: 'Match not found' });
+
+    const { rows: balls } = await pool.query(
+      `SELECT seq, innings, over_num, ball_in_over, batter, bowler,
+              runs, extras, is_wicket, is_legal, commentary
+       FROM balls
+       WHERE match_id = $1
+       ORDER BY seq ASC`,
+      [req.params.id]
+    );
+
+    res.json({ match, balls });
+  } catch (err) {
+    console.error('Replay fetch error:', err);
+    res.status(500).json({ error: 'Failed to load replay' });
+  }
+});

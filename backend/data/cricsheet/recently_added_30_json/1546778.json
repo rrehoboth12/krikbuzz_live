@@ -1,0 +1,3006 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-12-01",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Indore",
+    "dates": [
+      "2026-11-26"
+    ],
+    "event": {
+      "name": "Syed Mushtaq Ali Trophy",
+      "group": "Elite, Group B"
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "officials": {
+      "match_referees": [
+        "Youraj Singh"
+      ],
+      "umpires": [
+        "AK Argal",
+        "A Totre"
+      ]
+    },
+    "outcome": {
+      "winner": "Tamil Nadu",
+      "by": {
+        "runs": 38
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "Sunny Sandhu"
+    ],
+    "players": {
+      "Tamil Nadu": [
+        "VP Amit Sathvik",
+        "B Sachin",
+        "Tushar Raheja",
+        "C Andre Siddarth",
+        "S Rithik Easwaran",
+        "Sunny Sandhu",
+        "R Rajkumar",
+        "R Sai Kishore",
+        "G Kishoor",
+        "Gurjapneet Singh",
+        "J Subramanyan"
+      ],
+      "Saurashtra": [
+        "Vishvaraj Jadeja",
+        "H Desai",
+        "HS Pangalia",
+        "PN Mankad",
+        "S Gajjar",
+        "R Ahir",
+        "Siddhant Rana",
+        "MM Ulva",
+        "C Sakariya",
+        "KB Fuletra",
+        "JD Unadkat"
+      ]
+    },
+    "registry": {
+      "people": {
+        "A Totre": "b1d7d7bc",
+        "AK Argal": "0ee78cf3",
+        "B Sachin": "248dec76",
+        "C Andre Siddarth": "2a3be47a",
+        "C Sakariya": "2cdce1be",
+        "G Kishoor": "a0dea270",
+        "Gurjapneet Singh": "cc61ee8f",
+        "H Desai": "9c86350f",
+        "HS Pangalia": "75a16532",
+        "J Subramanyan": "eb19d010",
+        "JD Unadkat": "1e66c162",
+        "KB Fuletra": "49c05e35",
+        "MM Ulva": "f301c88c",
+        "PN Mankad": "663b5e34",
+        "R Ahir": "a24c3894",
+        "R Rajkumar": "bf944ed9",
+        "R Sai Kishore": "c7a995d3",
+        "S Gajjar": "ba19f1be",
+        "S Rithik Easwaran": "fce12645",
+        "Siddhant Rana": "09be0581",
+        "Sunny Sandhu": "59de09fb",
+        "Tushar Raheja": "cd649e47",
+        "VP Amit Sathvik": "7a545b5c",
+        "Vishvaraj Jadeja": "d30c6f81",
+        "Youraj Singh": "26f83fba"
+      },
+      "venues": {
+        "Holkar Cricket Stadium, Indore": "354f95b9"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "club",
+    "teams": [
+      "Tamil Nadu",
+      "Saurashtra"
+    ],
+    "toss": {
+      "decision": "field",
+      "winner": "Saurashtra"
+    },
+    "venue": "Holkar Cricket Stadium, Indore"
+  },
+  "innings": [
+    {
+      "team": "Tamil Nadu",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "VP Amit Sathvik",
+              "bowler": "JD Unadkat",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "VP Amit Sathvik",
+              "bowler": "JD Unadkat",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "VP Amit Sathvik",
+              "bowler": "JD Unadkat",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "B Sachin",
+              "bowler": "JD Unadkat",
+              "non_striker": "VP Amit Sathvik",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "B Sachin",
+              "bowler": "JD Unadkat",
+              "non_striker": "VP Amit Sathvik",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "VP Amit Sathvik",
+              "bowler": "JD Unadkat",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "VP Amit Sathvik",
+              "bowler": "C Sakariya",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "VP Amit Sathvik",
+              "bowler": "C Sakariya",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "VP Amit Sathvik",
+              "bowler": "C Sakariya",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "VP Amit Sathvik",
+              "bowler": "C Sakariya",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "B Sachin",
+              "bowler": "C Sakariya",
+              "non_striker": "VP Amit Sathvik",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "B Sachin",
+              "bowler": "C Sakariya",
+              "non_striker": "VP Amit Sathvik",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "VP Amit Sathvik",
+              "bowler": "JD Unadkat",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "VP Amit Sathvik",
+                  "fielders": [
+                    {
+                      "name": "H Desai"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Tushar Raheja",
+              "bowler": "JD Unadkat",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "B Sachin",
+              "bowler": "JD Unadkat",
+              "non_striker": "Tushar Raheja",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "B Sachin",
+              "bowler": "JD Unadkat",
+              "non_striker": "Tushar Raheja",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "B Sachin",
+              "bowler": "JD Unadkat",
+              "non_striker": "Tushar Raheja",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "B Sachin",
+              "bowler": "JD Unadkat",
+              "non_striker": "Tushar Raheja",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Tushar Raheja",
+              "bowler": "MM Ulva",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Tushar Raheja",
+              "bowler": "MM Ulva",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Tushar Raheja",
+              "bowler": "MM Ulva",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "B Sachin",
+              "bowler": "MM Ulva",
+              "non_striker": "Tushar Raheja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "Tushar Raheja",
+              "bowler": "MM Ulva",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "B Sachin",
+              "bowler": "MM Ulva",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Tushar Raheja",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "B Sachin",
+              "bowler": "MM Ulva",
+              "non_striker": "Tushar Raheja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "B Sachin",
+              "bowler": "C Sakariya",
+              "non_striker": "Tushar Raheja",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "B Sachin",
+              "bowler": "C Sakariya",
+              "non_striker": "Tushar Raheja",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "B Sachin",
+              "bowler": "C Sakariya",
+              "non_striker": "Tushar Raheja",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "B Sachin",
+              "bowler": "C Sakariya",
+              "non_striker": "Tushar Raheja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Tushar Raheja",
+              "bowler": "C Sakariya",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Tushar Raheja",
+              "bowler": "C Sakariya",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "B Sachin",
+              "bowler": "MM Ulva",
+              "non_striker": "Tushar Raheja",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Tushar Raheja",
+              "bowler": "MM Ulva",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Tushar Raheja",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "C Andre Siddarth",
+              "bowler": "MM Ulva",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "B Sachin",
+              "bowler": "MM Ulva",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "B Sachin",
+              "bowler": "MM Ulva",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "B Sachin",
+              "bowler": "MM Ulva",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "C Andre Siddarth",
+              "bowler": "KB Fuletra",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "C Andre Siddarth",
+              "bowler": "KB Fuletra",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "C Andre Siddarth",
+              "bowler": "KB Fuletra",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "B Sachin",
+              "bowler": "KB Fuletra",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "C Andre Siddarth",
+              "bowler": "KB Fuletra",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "C Andre Siddarth",
+              "bowler": "KB Fuletra",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "C Andre Siddarth",
+              "bowler": "PN Mankad",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "C Andre Siddarth",
+              "bowler": "PN Mankad",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "B Sachin",
+              "bowler": "PN Mankad",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "C Andre Siddarth",
+              "bowler": "PN Mankad",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "B Sachin",
+              "bowler": "PN Mankad",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "C Andre Siddarth",
+              "bowler": "PN Mankad",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "B Sachin",
+              "bowler": "S Gajjar",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "C Andre Siddarth",
+              "bowler": "S Gajjar",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "B Sachin",
+              "bowler": "S Gajjar",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "B Sachin",
+              "bowler": "S Gajjar",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "C Andre Siddarth",
+              "bowler": "S Gajjar",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "C Andre Siddarth",
+              "bowler": "S Gajjar",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "C Andre Siddarth",
+              "bowler": "PN Mankad",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "B Sachin",
+              "bowler": "PN Mankad",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "B Sachin",
+              "bowler": "PN Mankad",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "C Andre Siddarth",
+              "bowler": "PN Mankad",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "C Andre Siddarth",
+              "bowler": "PN Mankad",
+              "non_striker": "B Sachin",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "B Sachin",
+              "bowler": "PN Mankad",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "B Sachin",
+                  "fielders": [
+                    {
+                      "name": "MM Ulva"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "C Andre Siddarth",
+              "bowler": "JD Unadkat",
+              "non_striker": "S Rithik Easwaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "S Rithik Easwaran",
+              "bowler": "JD Unadkat",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "S Rithik Easwaran",
+              "bowler": "JD Unadkat",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "S Rithik Easwaran",
+              "bowler": "JD Unadkat",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "S Rithik Easwaran",
+              "bowler": "JD Unadkat",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "C Andre Siddarth",
+              "bowler": "JD Unadkat",
+              "non_striker": "S Rithik Easwaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "C Andre Siddarth",
+              "bowler": "PN Mankad",
+              "non_striker": "S Rithik Easwaran",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "C Andre Siddarth",
+              "bowler": "PN Mankad",
+              "non_striker": "S Rithik Easwaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "S Rithik Easwaran",
+              "bowler": "PN Mankad",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "C Andre Siddarth",
+              "bowler": "PN Mankad",
+              "non_striker": "S Rithik Easwaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "S Rithik Easwaran",
+              "bowler": "PN Mankad",
+              "non_striker": "C Andre Siddarth",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "C Andre Siddarth",
+              "bowler": "PN Mankad",
+              "non_striker": "S Rithik Easwaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "C Andre Siddarth",
+              "bowler": "C Sakariya",
+              "non_striker": "S Rithik Easwaran",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "C Andre Siddarth",
+                  "fielders": [
+                    {
+                      "name": "H Desai"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "Sunny Sandhu",
+              "bowler": "C Sakariya",
+              "non_striker": "S Rithik Easwaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "S Rithik Easwaran",
+              "bowler": "C Sakariya",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "S Rithik Easwaran",
+              "bowler": "C Sakariya",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Sunny Sandhu",
+              "bowler": "C Sakariya",
+              "non_striker": "S Rithik Easwaran",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Sunny Sandhu",
+              "bowler": "C Sakariya",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "S Rithik Easwaran",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "Sunny Sandhu",
+              "bowler": "C Sakariya",
+              "non_striker": "S Rithik Easwaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Sunny Sandhu",
+              "bowler": "KB Fuletra",
+              "non_striker": "S Rithik Easwaran",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "S Rithik Easwaran",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "S Rithik Easwaran",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Sunny Sandhu",
+              "bowler": "MM Ulva",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "R Rajkumar",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.1",
+              "batter": "Sunny Sandhu",
+              "bowler": "MM Ulva",
+              "non_striker": "R Rajkumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "R Rajkumar",
+              "bowler": "MM Ulva",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "R Rajkumar",
+              "bowler": "MM Ulva",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "Sunny Sandhu",
+              "bowler": "MM Ulva",
+              "non_striker": "R Rajkumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "R Rajkumar",
+              "bowler": "MM Ulva",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "R Rajkumar",
+              "bowler": "MM Ulva",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "Sunny Sandhu",
+              "bowler": "KB Fuletra",
+              "non_striker": "R Rajkumar",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "Sunny Sandhu",
+              "bowler": "KB Fuletra",
+              "non_striker": "R Rajkumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "extras": {
+                "byes": 4
+              },
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 4,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "R Rajkumar",
+              "bowler": "JD Unadkat",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "R Rajkumar",
+              "bowler": "JD Unadkat",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "Sunny Sandhu",
+              "bowler": "JD Unadkat",
+              "non_striker": "R Rajkumar",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Sunny Sandhu",
+              "bowler": "JD Unadkat",
+              "non_striker": "R Rajkumar",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "R Rajkumar",
+              "bowler": "JD Unadkat",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "Sunny Sandhu",
+              "bowler": "JD Unadkat",
+              "non_striker": "R Rajkumar",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "R Rajkumar",
+              "bowler": "KB Fuletra",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "Sunny Sandhu",
+              "bowler": "MM Ulva",
+              "non_striker": "R Rajkumar",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "Sunny Sandhu",
+              "bowler": "MM Ulva",
+              "non_striker": "R Rajkumar",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "Sunny Sandhu",
+              "bowler": "MM Ulva",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "R Rajkumar",
+              "runs": {
+                "batter": 1,
+                "extras": 1,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "R Rajkumar",
+              "bowler": "MM Ulva",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "R Rajkumar",
+              "bowler": "MM Ulva",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "R Rajkumar",
+              "bowler": "MM Ulva",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "R Rajkumar",
+              "bowler": "MM Ulva",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "R Rajkumar",
+              "bowler": "MM Ulva",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "R Rajkumar",
+                  "fielders": [
+                    {
+                      "name": "JD Unadkat"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "R Sai Kishore",
+              "bowler": "MM Ulva",
+              "non_striker": "Sunny Sandhu",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "Sunny Sandhu",
+              "bowler": "C Sakariya",
+              "non_striker": "R Sai Kishore",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "Sunny Sandhu",
+              "bowler": "C Sakariya",
+              "non_striker": "R Sai Kishore",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "Sunny Sandhu",
+              "bowler": "C Sakariya",
+              "non_striker": "R Sai Kishore",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Sunny Sandhu",
+                  "fielders": [
+                    {
+                      "name": "KB Fuletra"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "G Kishoor",
+              "bowler": "C Sakariya",
+              "non_striker": "R Sai Kishore",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "R Sai Kishore",
+              "bowler": "C Sakariya",
+              "non_striker": "G Kishoor",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "R Sai Kishore",
+              "bowler": "C Sakariya",
+              "non_striker": "G Kishoor",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "R Sai Kishore",
+                  "kind": "bowled"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Saurashtra",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "Vishvaraj Jadeja",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "Vishvaraj Jadeja",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Vishvaraj Jadeja",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "HS Pangalia",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "HS Pangalia",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "HS Pangalia",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "HS Pangalia",
+                  "fielders": [
+                    {
+                      "name": "R Sai Kishore"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "PN Mankad",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "H Desai",
+              "bowler": "G Kishoor",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "H Desai",
+              "bowler": "G Kishoor",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "PN Mankad",
+              "bowler": "G Kishoor",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "PN Mankad",
+              "bowler": "G Kishoor",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "PN Mankad",
+              "bowler": "G Kishoor",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "PN Mankad",
+              "bowler": "G Kishoor",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "H Desai",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "H Desai",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "H Desai",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "PN Mankad",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "PN Mankad",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "PN Mankad",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "PN Mankad",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "H Desai",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "H Desai",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "H Desai",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "H Desai",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "H Desai",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "H Desai",
+                  "fielders": [
+                    {
+                      "name": "G Kishoor"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "S Gajjar",
+              "bowler": "Gurjapneet Singh",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "S Gajjar",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "S Gajjar",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "S Gajjar",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "S Gajjar",
+                  "fielders": [
+                    {
+                      "name": "R Sai Kishore"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "R Ahir",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "PN Mankad",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "R Ahir",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "PN Mankad",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "R Ahir",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "R Ahir",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "R Ahir",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "PN Mankad",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "R Ahir",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "PN Mankad",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "R Ahir",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "R Ahir",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "R Ahir",
+                  "fielders": [
+                    {
+                      "name": "Tushar Raheja"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Siddhant Rana",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "PN Mankad",
+              "bowler": "R Sai Kishore",
+              "non_striker": "Siddhant Rana",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Siddhant Rana",
+              "bowler": "R Sai Kishore",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Siddhant Rana",
+                  "fielders": [
+                    {
+                      "name": "VP Amit Sathvik"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "MM Ulva",
+              "bowler": "R Sai Kishore",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "PN Mankad",
+              "bowler": "R Sai Kishore",
+              "non_striker": "MM Ulva",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "MM Ulva",
+              "bowler": "R Sai Kishore",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "PN Mankad",
+              "bowler": "R Sai Kishore",
+              "non_striker": "MM Ulva",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "MM Ulva",
+              "bowler": "J Subramanyan",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "MM Ulva",
+              "bowler": "J Subramanyan",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "MM Ulva",
+                  "fielders": [
+                    {
+                      "name": "Tushar Raheja"
+                    }
+                  ],
+                  "kind": "stumped"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "C Sakariya",
+              "bowler": "J Subramanyan",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "PN Mankad",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "PN Mankad",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "C Sakariya",
+              "bowler": "J Subramanyan",
+              "non_striker": "PN Mankad",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "PN Mankad",
+              "bowler": "R Sai Kishore",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "PN Mankad",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "KB Fuletra",
+              "bowler": "R Sai Kishore",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "KB Fuletra",
+              "bowler": "R Sai Kishore",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "KB Fuletra",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "JD Unadkat",
+              "bowler": "R Sai Kishore",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "C Sakariya",
+              "bowler": "R Sai Kishore",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "C Sakariya",
+              "bowler": "R Sai Kishore",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "JD Unadkat",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "JD Unadkat",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "C Sakariya",
+              "bowler": "J Subramanyan",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "C Sakariya",
+              "bowler": "J Subramanyan",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "JD Unadkat",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "C Sakariya",
+              "bowler": "J Subramanyan",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "C Sakariya",
+              "bowler": "G Kishoor",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "JD Unadkat",
+              "bowler": "G Kishoor",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "JD Unadkat",
+              "bowler": "G Kishoor",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "JD Unadkat",
+              "bowler": "G Kishoor",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "JD Unadkat",
+              "bowler": "G Kishoor",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "JD Unadkat",
+              "bowler": "G Kishoor",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "C Sakariya",
+              "bowler": "J Subramanyan",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "JD Unadkat",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "C Sakariya",
+              "bowler": "J Subramanyan",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "JD Unadkat",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "JD Unadkat",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "JD Unadkat",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "JD Unadkat",
+              "bowler": "R Sai Kishore",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "C Sakariya",
+              "bowler": "R Sai Kishore",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "JD Unadkat",
+              "bowler": "R Sai Kishore",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "JD Unadkat",
+              "bowler": "R Sai Kishore",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "JD Unadkat",
+              "bowler": "R Sai Kishore",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "C Sakariya",
+              "bowler": "R Sai Kishore",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "JD Unadkat",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "JD Unadkat",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "JD Unadkat",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "C Sakariya",
+              "bowler": "J Subramanyan",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "JD Unadkat",
+              "bowler": "J Subramanyan",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "C Sakariya",
+              "bowler": "J Subramanyan",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "C Sakariya",
+              "bowler": "R Sai Kishore",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "JD Unadkat",
+              "bowler": "R Sai Kishore",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "C Sakariya",
+              "bowler": "R Sai Kishore",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "C Sakariya",
+              "bowler": "R Sai Kishore",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "C Sakariya",
+              "bowler": "R Sai Kishore",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "C Sakariya",
+              "bowler": "R Sai Kishore",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "C Sakariya",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "C Sakariya",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "C Sakariya",
+              "bowler": "Gurjapneet Singh",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "JD Unadkat",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "JD Unadkat",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "C Sakariya",
+              "bowler": "Gurjapneet Singh",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "C Sakariya",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "JD Unadkat",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "C Sakariya",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "JD Unadkat",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "JD Unadkat",
+              "bowler": "Sunny Sandhu",
+              "non_striker": "C Sakariya",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "JD Unadkat",
+                  "fielders": [
+                    {
+                      "name": "Gurjapneet Singh"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 193
+      }
+    }
+  ]
+}
