@@ -1,6 +1,7 @@
 # Krikbuzz Live
 
 A mobile-first, real-time cricket match centre featuring live WebSocket commentary, a 2,263-match historical Cricsheet replay archive, over-bucket predictions, leaderboards, moderated fan chat, grounded AI Q&A, and a side-by-side broadcast comparison stage.
+Live link here:https://krikbuzz-live-one-murex.vercel.app/
 
 ## Features
 
